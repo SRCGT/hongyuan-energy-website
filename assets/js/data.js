@@ -220,6 +220,7 @@
     heat: heat,
     HEAT: HEAT,
     productCard: productCard,
+    productHref: productHref,
     delegateAddToQuote: delegateAddToQuote,
     bindScenes: bindScenes,
     sceneName: sceneName,

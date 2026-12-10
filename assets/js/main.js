@@ -166,13 +166,7 @@
     });
   }
 
-  var searchBtn = document.getElementById('searchBtn');
-  if (searchBtn) {
-    searchBtn.addEventListener('click', function () {
-      var toast = (window.HY && window.HY.toast) ? window.HY.toast : function () {};
-      toast('站内搜索请在产品列表页使用关键词检索');
-    });
-  }
+  /* 顶部搜索入口由 common.js 的全局搜索接管 */
 
   /* ---------- 5. 合并到公共接口（不覆盖 common.js 的方法） ---------- */
   window.HY = window.HY || {};

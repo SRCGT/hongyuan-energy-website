@@ -288,11 +288,280 @@
     });
   }
 
+  /* ---------- 13. 全局搜索：任意页面可检索产品 / 案例 / 新闻 / 页面 ---------- */
+  var SEARCH_PAGES = [
+    { title: '首页', href: 'index.html', meta: '品牌、产品线与项目总览' },
+    { title: '关于我们', href: 'pages/about.html', meta: '集团简介、发展历程、资质认证、制造基地' },
+    { title: '产品与方案', href: 'pages/products.html', meta: '12 款整机与系统，支持分类、场景与排序筛选' },
+    { title: '项目案例', href: 'pages/cases.html', meta: '8 个已交付项目，按区域与容量查看' },
+    { title: '新闻动态', href: 'pages/news.html', meta: '10 条集团与产品新闻' },
+    { title: '联系我们', href: 'pages/contact.html', meta: '电话、邮箱、地址与在线留言' },
+    { title: '询价清单', href: 'pages/quote.html', meta: '已选产品、配置与合计金额' },
+    { title: '提交询价', href: 'pages/checkout.html', meta: '填写项目信息，生成询价单' },
+    { title: '用户中心', href: 'pages/user.html', meta: '我的询价单、收藏与浏览历史' },
+    { title: '登录与注册', href: 'pages/login.html', meta: '本机账号登录，纯前端演示' }
+  ];
+
+  function initGlobalSearch() {
+    var triggers = [];
+    $$('#searchBtn, #siteHeader .icon-btn[aria-label*="搜索"]').forEach(function (node) {
+      if (triggers.indexOf(node) === -1) triggers.push(node);
+    });
+    if (!triggers.length) return;
+
+    var TYPE_ORDER = ['产品', '案例', '新闻', '页面'];
+    var dialog = null, input = null, bodyEl = null, countEl = null;
+    var promise = null, flat = [], active = -1, lastFocus = null, timer = null;
+    var dataLoading = null;
+
+    /* 数据层按需加载：没有引入 data.js 的页面在首次搜索时再补上 */
+    function ensureData() {
+      if (window.HYData) return Promise.resolve(window.HYData);
+      if (dataLoading) return dataLoading;
+      dataLoading = new Promise(function (resolve) {
+        var s = document.createElement('script');
+        s.src = BASE + 'assets/js/data.js';
+        s.onload = function () { resolve(window.HYData || null); };
+        s.onerror = function () { resolve(null); };
+        document.head.appendChild(s);
+      });
+      return dataLoading;
+    }
+
+    function buildIndex() {
+      if (promise) return promise;
+      promise = ensureData().then(function () {
+        if (!window.HYData) return [];
+        return Promise.all([
+        window.HYData.getProducts(),
+        window.HYData.getCases(),
+        window.HYData.getNews(),
+        window.HYData.getCategories()
+      ]).then(function (res) {
+        var products = res[0] || [], cases = res[1] || [], news = res[2] || [];
+        var cats = res[3] || { list: [], scenes: [] };
+        var catMap = {}, sceneMap = {};
+        (cats.list || []).forEach(function (c) { catMap[c.id] = c.name; });
+        (cats.scenes || []).forEach(function (s) { sceneMap[s.id] = s.name; });
+
+        var items = [];
+        products.forEach(function (p) {
+          var scenes = (p.scenes || []).map(function (s) { return sceneMap[s] || s; }).join(' ');
+          items.push({
+            type: '产品',
+            title: p.name,
+            meta: [p.model, catMap[p.categoryId] || '', p.subtitle].filter(Boolean).join(' · '),
+            href: window.HYData.productHref(p.id),
+            hay: [p.name, p.model, p.subtitle, catMap[p.categoryId] || '', scenes,
+                  (p.tags || []).join(' '), p.summary || ''].join(' ')
+          });
+        });
+        cases.forEach(function (c) {
+          items.push({
+            type: '案例',
+            title: c.title,
+            meta: [c.region, c.capacity, catMap[c.categoryId] || ''].filter(Boolean).join(' · '),
+            href: BASE + 'pages/case-detail.html?id=' + encodeURIComponent(c.id),
+            hay: [c.title, c.region, c.capacity, c.year, c.summary || ''].join(' ')
+          });
+        });
+        news.forEach(function (n) {
+          items.push({
+            type: '新闻',
+            title: n.title,
+            meta: [n.category, dateText(n.date)].filter(Boolean).join(' · '),
+            href: BASE + 'pages/news-detail.html?id=' + encodeURIComponent(n.id),
+            hay: [n.title, n.category, n.summary || ''].join(' ')
+          });
+        });
+        SEARCH_PAGES.forEach(function (pg) {
+          items.push({
+            type: '页面',
+            title: pg.title,
+            meta: pg.meta,
+            href: BASE + pg.href,
+            hay: pg.title + ' ' + pg.meta
+          });
+        });
+        return items;
+      }).catch(function () { return []; });
+      }).catch(function () { return []; });
+      return promise;
+    }
+
+    function showHint() {
+      flat = [];
+      active = -1;
+      bodyEl.innerHTML = '<p class="gsearch__hint">输入关键词，可检索 12 款产品、8 个项目案例、10 条新闻与全部页面。<br>试试「风电」「储能」「内蒙古」「认证」。</p>';
+      if (countEl) countEl.textContent = '';
+    }
+
+    function render(list, kw) {
+      flat = [];
+      active = -1;
+      if (!list.length) {
+        bodyEl.innerHTML = '<p class="gsearch__empty"><strong>没有找到「' + escapeHtml(kw) + '」</strong><br>换一个关键词试试，例如「风电」「储能」「案例」或「联系」。</p>';
+        countEl.textContent = '';
+        return;
+      }
+      var groups = {};
+      list.forEach(function (it) {
+        if (!groups[it.type]) groups[it.type] = [];
+        groups[it.type].push(it);
+      });
+      var out = '';
+      TYPE_ORDER.forEach(function (type) {
+        var arr = groups[type];
+        if (!arr) return;
+        out += '<div class="gsearch__group"><p class="gsearch__group-title">' +
+               type + '<em>共 ' + arr.length + ' 条</em></p>';
+        arr.slice(0, 5).forEach(function (it) {
+          flat.push(it);
+          out += '<a class="gsearch__item" href="' + it.href + '" data-gs-index="' + (flat.length - 1) + '">' +
+                   '<span class="gsearch__text">' +
+                     '<span class="gsearch__title">' + highlight(it.title, kw) + '</span>' +
+                     '<span class="gsearch__meta">' + escapeHtml(it.meta) + '</span>' +
+                   '</span>' +
+                 '</a>';
+        });
+        out += '</div>';
+      });
+      bodyEl.innerHTML = out;
+      countEl.textContent = '共 ' + list.length + ' 条结果';
+      bodyEl.scrollTop = 0;
+    }
+
+    function run(kw) {
+      var q = String(kw || '').trim();
+      if (!q) { showHint(); return; }
+      var low = q.toLowerCase();
+      var words = low.split(/\s+/).filter(Boolean);
+      buildIndex().then(function (items) {
+        if (input.value.trim() !== q) return;
+        var hits = [];
+        items.forEach(function (it) {
+          var title = it.title.toLowerCase(), hay = it.hay.toLowerCase();
+          var score = 0;
+          if (title === low) score = 6;
+          else if (title.indexOf(low) > -1) score = 5;
+          else if (hay.indexOf(low) > -1) score = 3;
+          else if (words.length > 1 && words.every(function (w) { return hay.indexOf(w) > -1; })) score = 2;
+          if (score) hits.push({ item: it, score: score });
+        });
+        hits.sort(function (a, b) { return b.score - a.score; });
+        render(hits.map(function (h) { return h.item; }), q);
+      });
+    }
+
+    function move(step) {
+      if (!flat.length) return;
+      active = (active + step + flat.length) % flat.length;
+      $$('.gsearch__item', bodyEl).forEach(function (node, i) {
+        node.classList.toggle('is-active', i === active);
+        if (i === active && node.scrollIntoView) node.scrollIntoView({ block: 'nearest' });
+      });
+    }
+
+    function go() {
+      if (active > -1 && flat[active]) { location.href = flat[active].href; return; }
+      if (flat.length) location.href = flat[0].href;
+    }
+
+    function close() {
+      if (!dialog || !dialog.classList.contains('is-open')) return;
+      dialog.classList.remove('is-open');
+      dialog.setAttribute('hidden', '');
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    function build() {
+      if (dialog) return;
+      dialog = el('div', 'gsearch', '');
+      dialog.id = 'globalSearch';
+      dialog.setAttribute('hidden', '');
+      dialog.innerHTML =
+        '<div class="gsearch__mask" data-gs-close></div>' +
+        '<div class="gsearch__panel" role="dialog" aria-modal="true" aria-label="站内搜索">' +
+          '<div class="gsearch__bar">' +
+            '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg>' +
+            '<input class="gsearch__input" id="gsearchInput" type="search" placeholder="搜索产品、案例、新闻或页面" autocomplete="off" spellcheck="false" aria-label="站内搜索关键词">' +
+            '<button class="gsearch__esc" type="button" data-gs-close aria-label="关闭搜索">Esc</button>' +
+          '</div>' +
+          '<div class="gsearch__body" id="gsearchBody"></div>' +
+          '<div class="gsearch__foot"><span>↑↓ 选择</span><span>Enter 打开</span><span>Esc 关闭</span><span class="gsearch__count" id="gsearchCount"></span></div>' +
+        '</div>';
+      document.body.appendChild(dialog);
+      input = $('#gsearchInput', dialog);
+      bodyEl = $('#gsearchBody', dialog);
+      countEl = $('#gsearchCount', dialog);
+
+      dialog.addEventListener('click', function (e) {
+        if (e.target.closest('[data-gs-close]')) { close(); }
+      });
+      dialog.addEventListener('mousemove', function (e) {
+        var link = e.target.closest('.gsearch__item');
+        if (!link) return;
+        var i = Number(link.getAttribute('data-gs-index'));
+        if (i !== active) {
+          active = i;
+          $$('.gsearch__item', bodyEl).forEach(function (node, k) {
+            node.classList.toggle('is-active', k === i);
+          });
+        }
+      });
+      input.addEventListener('input', function () {
+        clearTimeout(timer);
+        var val = input.value;
+        timer = setTimeout(function () { run(val); }, 160);
+      });
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
+        else if (e.key === 'Enter') { e.preventDefault(); go(); }
+        else if (e.key === 'Escape') { e.preventDefault(); close(); }
+      });
+    }
+
+    function open(kw) {
+      build();
+      lastFocus = document.activeElement;
+      dialog.removeAttribute('hidden');
+      dialog.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      input.value = kw || '';
+      if (kw) run(kw); else showHint();
+      setTimeout(function () { input.focus(); input.select(); }, 30);
+    }
+
+    triggers.forEach(function (node) {
+      node.setAttribute('aria-haspopup', 'dialog');
+      node.setAttribute('aria-label', '站内搜索');
+      node.addEventListener('click', function (e) {
+        e.preventDefault();
+        open('');
+      });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+        e.preventDefault();
+        open('');
+      } else if (e.key === 'Escape') {
+        close();
+      }
+    });
+
+    var preset = query('q');
+    if (preset) open(preset);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initNav();
     initTheme();
     initYear();
     initActiveNav();
+    initGlobalSearch();
     syncQuoteCount();
     checkProtocol();
   });
