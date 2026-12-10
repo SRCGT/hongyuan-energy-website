@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>询价清单 · 鸿远能源装备集团</title>
+<meta name="description" content="查看已加入询价清单的产品与配置，调整数量并提交询价。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">集团总部 · 内蒙古呼和浩特</span>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span class="topbar__item">国家高新技术企业 · 专精特新“小巨人”</span>
+      <span class="topbar__right"><a href="about.html">集团概况</a><a href="contact.html">EN</a><a href="contact.html">服务热线 0471-398 6000</a></span>
+    </div>
+  </div>
+  <div class="nav" id="navBar">
+    <div class="container nav__inner">
+      <a class="brand" href="../index.html" aria-label="鸿远能源装备集团 首页">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 9.5 21.6 24.5h-11.2Z" fill="currentColor" opacity=".2"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+        <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+      </nav>
+      <div class="nav__tools">
+        <a class="icon-btn" href="products.html" aria-label="搜索产品"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <button class="icon-btn" type="button" id="themeBtn" aria-label="切换深色模式" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <a class="quote-btn" href="quote.html"><span>询价清单</span><b class="quote-btn__count" data-quote-count>0</b></a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="drawer__nav" aria-label="移动端导航">
+      <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+      <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+    </nav>
+    <div class="drawer__foot"><p>服务热线</p><strong>0471-398 6000</strong></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__inner">
+      <nav class="breadcrumb" aria-label="当前位置"><a href="../index.html">首页</a><span>/</span><span aria-current="page">询价清单</span></nav>
+      <h1>询价清单</h1>
+      <p class="page-head__desc">清单保存在本机浏览器中，关闭页面后再次打开仍然保留。确认数量与配置后提交询价，48 小时内给出选型建议与书面报价。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:clamp(32px,4vw,48px) clamp(56px,7vw,96px)">
+    <div class="container">
+      <div id="quoteBody">
+        <p class="list-meta">正在读取本地清单…</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <span class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </span>
+      <p>新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p>
+    </div>
+    <div class="footer__col"><h3>产品与方案</h3><ul><li><a href="products.html?cat=wind">陆上风电整机</a></li><li><a href="products.html?cat=storage">储能系统</a></li><li><a href="products.html?cat=grid">智能配电装备</a></li><li><a href="products.html?cat=digital">数字运维</a></li></ul></div>
+    <div class="footer__col"><h3>关于我们</h3><ul><li><a href="about.html">集团简介</a></li><li><a href="about.html#base">制造基地</a></li><li><a href="about.html#cert">资质与认证</a></li><li><a href="contact.html">加入我们</a></li></ul></div>
+    <div class="footer__col"><h3>服务支持</h3><ul><li><a href="news-detail.html?id=n-005">选型手册</a></li><li><a href="contact.html#faq">常见问题</a></li><li><a href="contact.html">售后服务</a></li><li><a href="contact.html">联系我们</a></li></ul></div>
+    <div class="footer__col footer__col--contact"><h3>联系方式</h3><p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p><p>电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <em data-year>2026</em> 鸿远能源装备集团有限公司</span>
+    <span>蒙ICP备00000000号（示例）</span>
+    <a class="footer__admin" href="../admin.html">内容后台（演示）</a><span class="footer__note">本站为课程作业演示站点，企业信息与数据均为虚构示例</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/data.js"></script>
+<script>
+(function () {
+  'use strict';
+  var HY = window.HY;
+  var bodyEl = document.getElementById('quoteBody');
+
+  function render() {
+    var list = HY.getQuote();
+    if (!list.length) {
+      bodyEl.innerHTML =
+        '<div class="p-empty"><strong>清单还是空的</strong>' +
+        '在产品列表或详情页点击“加入询价”，设备会自动记录在这里。' +
+        '<div style="margin-top:24px"><a class="btn--line" href="products.html">浏览产品与方案</a></div></div>';
+      return;
+    }
+
+    var rows = list.map(function (item, i) {
+      return '<tr data-i="' + i + '">' +
+        '<td data-label="产品"><div class="q-row__product">' +
+          '<img src="' + HY.imgUrl(item.cover) + '" alt="' + HY.escapeHtml(item.name) + '">' +
+          '<div><div class="q-row__name">' + HY.escapeHtml(item.name) + '</div>' +
+          '<div class="q-row__cfg">' + HY.escapeHtml(item.config || '标准型') + ' · ' + HY.escapeHtml(item.model || '') + '</div></div>' +
+        '</div></td>' +
+        '<td data-label="单价"><span class="q-row__price">' + HY.priceText(item.price + (item.delta || 0)) + '</span></td>' +
+        '<td data-label="数量"><div class="qty">' +
+          '<button type="button" data-act="minus" aria-label="减少">−</button>' +
+          '<input type="number" value="' + item.qty + '" min="1" max="99" data-act="qty" aria-label="数量">' +
+          '<button type="button" data-act="plus" aria-label="增加">+</button>' +
+        '</div></td>' +
+        '<td data-label="小计"><b class="q-row__sum">' + HY.priceText(HY.quoteSubtotal(item)) + '</b></td>' +
+        '<td data-label="操作"><button class="q-del" type="button" data-act="del">移除</button></td>' +
+      '</tr>';
+    }).join('');
+
+    var qtySum = HY.quoteCount();
+    bodyEl.innerHTML =
+      '<table class="q-table"><caption class="list-meta" style="text-align:left">共 ' + list.length + ' 种设备 / ' + qtySum + ' 件，价格均为参考指导价</caption>' +
+      '<thead><tr><th>产品与配置</th><th>单价</th><th>数量</th><th>小计</th><th>操作</th></tr></thead>' +
+      '<tbody>' + rows + '</tbody></table>' +
+      '<div class="q-foot">' +
+        '<div class="q-total">参考合计<b>' + HY.priceText(HY.quoteTotal()) + '</b></div>' +
+        '<div class="q-actions">' +
+          '<a class="btn--line" href="products.html">继续选型</a>' +
+          '<button class="btn--line" type="button" id="clearBtn">清空清单</button>' +
+          '<a class="btn--solid" href="checkout.html">提交询价</a>' +
+        '</div>' +
+      '</div>' +
+      '<p class="notice" style="margin-top:24px">参考指导价用于选型对比，最终报价以询价单回复为准；整机价格不含运杂、吊装与现场服务费用。</p>';
+
+    bodyEl.querySelector('.q-table').addEventListener('click', onTableClick);
+    document.getElementById('clearBtn').addEventListener('click', function () {
+      HY.clearQuote();
+      render();
+      HY.toast('清单已清空');
+    });
+  }
+
+  function onTableClick(e) {
+    var btn = e.target.closest('[data-act]');
+    if (!btn) return;
+    var row = e.target.closest('tr');
+    var index = Number(row.getAttribute('data-i'));
+    var list = HY.getQuote();
+    var item = list[index];
+    if (!item) return;
+    var act = btn.getAttribute('data-act');
+
+    if (act === 'del') {
+      HY.removeQuote(item.id, item.config);
+      render();
+      HY.toast('已从清单移除：' + item.name);
+      return;
+    }
+    if (act === 'minus' || act === 'plus') {
+      var next = Number(item.qty) + (act === 'plus' ? 1 : -1);
+      HY.updateQty(item.id, item.config, next);
+      render();
+      return;
+    }
+    if (act === 'qty') return;
+  }
+
+  bodyEl.addEventListener('change', function (e) {
+    var input = e.target.closest('[data-act="qty"]');
+    if (!input) return;
+    var row = e.target.closest('tr');
+    var list = HY.getQuote();
+    var item = list[Number(row.getAttribute('data-i'))];
+    if (!item) return;
+    HY.updateQty(item.id, item.config, input.value);
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
+
+
+

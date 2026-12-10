@@ -1,0 +1,13 @@
+# 系统生成文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 日志
+*.log
+
+# 依赖目录（本项目无构建工具，预留）
+node_modules/
+
+# cpolar 客户端不属于站点源码（存放在本机用户目录）
+cpolar.exe

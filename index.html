@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鸿远能源装备集团 · 新能源装备与系统解决方案</title>
+<meta name="description" content="鸿远集团深耕新能源装备制造十五年，提供陆上风电整机、工商业储能系统、智能配电装备与数字运维平台，服务全国 1200 余个能源项目。">
+<meta name="theme-color" content="#0d1b26">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="鸿远能源装备集团">
+<meta property="og:title" content="鸿远能源装备集团 · 新能源装备与系统解决方案">
+<meta property="og:description" content="陆上风电整机、储能系统、智能配电装备与数字运维，覆盖从发电到用电的四段链路。">
+<meta property="og:image" content="assets/img/hero-windfarm.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "鸿远能源装备集团",
+  "alternateName": "HONGYUAN GROUP",
+  "description": "新能源装备制造与系统解决方案企业，产品覆盖陆上风电整机、储能系统、智能配电装备与数字运维。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "内蒙古自治区",
+    "addressLocality": "呼和浩特市",
+    "streetAddress": "赛罕区鸿远科技园 1 号楼",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-471-3986000",
+    "contactType": "sales",
+    "email": "contact@hongyuan-group.example"
+  }
+}
+</script>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="preload" as="image" href="assets/img/hero-windfarm.jpg" fetchpriority="high">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">集团总部 · 内蒙古呼和浩特</span>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span class="topbar__item">国家高新技术企业 · 专精特新“小巨人”</span>
+      <span class="topbar__right">
+        <a href="#contact">投资者关系</a>
+        <a href="#contact">EN</a>
+        <a href="#contact">服务热线 0471-398 6000</a>
+      </span>
+    </div>
+  </div>
+
+  <div class="nav" id="navBar">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="鸿远能源装备集团 首页">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+            <path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M16 9.5 21.6 24.5h-11.2Z" fill="currentColor" opacity=".2"/>
+            <path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>鸿远集团</strong>
+          <em>HONGYUAN GROUP</em>
+        </span>
+      </a>
+
+      <nav class="nav__links" aria-label="主导航">
+        <a href="index.html" class="is-current">首页</a>
+        <a href="#products">产品与方案</a>
+        <a href="#cases">项目案例</a>
+        <a href="#about">关于我们</a>
+        <a href="#news">新闻动态</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+
+      <div class="nav__tools">
+        <button class="icon-btn" type="button" id="searchBtn" aria-label="搜索">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <button class="icon-btn" type="button" id="themeBtn" aria-label="切换深色模式" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+        <a class="quote-btn" href="#contact">
+          <span>询价清单</span>
+          <b class="quote-btn__count" id="quoteCount" aria-label="清单数量">0</b>
+        </a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="drawer__nav" aria-label="移动端导航">
+      <a href="index.html">首页</a>
+      <a href="#products">产品与方案</a>
+      <a href="#cases">项目案例</a>
+      <a href="#about">关于我们</a>
+      <a href="#news">新闻动态</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <div class="drawer__foot">
+      <p>服务热线</p>
+      <strong>0471-398 6000</strong>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ===== 首屏横幅 ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero__media" id="heroMedia">
+      <img class="hero__img is-active" src="assets/img/hero-windfarm.jpg" alt="黄昏时分的山谷风电场，风力发电机沿山脊排列" width="2000" height="1125" fetchpriority="high">
+    </div>
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light" id="heroEyebrow">新能源装备 · 系统解决方案</p>
+        <h1 class="hero__title" id="heroTitle">以装备之力<br>托举每一度绿电</h1>
+        <p class="hero__desc" id="heroDesc">鸿远集团深耕新能源装备制造十五年，以风电整机、储能系统、智能配电与数字运维，为全国 1200 余个能源项目提供从设备到并网的全链条支撑。</p>
+        <div class="hero__actions" id="heroActions">
+          <a class="btn btn--light" href="#products">浏览产品与方案</a>
+          <a class="btn btn--ghost" href="#contact">预约技术交流</a>
+        </div>
+      </div>
+      <div class="hero__meta">
+        <span>集团总部 · 内蒙古呼和浩特</span>
+        <span class="hero__meta-line" aria-hidden="true"></span>
+        <span>4 大制造基地 · 25 年运维承诺</span>
+      </div>
+    </div>
+    <div class="hero__arrows">
+      <button type="button" id="heroPrev" aria-label="上一张横幅"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+      <button type="button" id="heroNext" aria-label="下一张横幅"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+    </div>
+    <div class="hero__dots" id="heroDots" role="tablist" aria-label="首页横幅切换"></div>
+    <a class="hero__scroll" href="#stats" aria-label="向下浏览">
+      <span>SCROLL</span>
+      <i aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ===== 实力数据 ===== -->
+  <section class="stats" id="stats" aria-label="集团实力数据">
+    <div class="container stats__grid">
+      <div class="stat">
+        <span class="stat__num"><b data-count="15">15</b><i>年</i></span>
+        <span class="stat__label">行业深耕</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num"><b data-count="4">4</b><i>大</i></span>
+        <span class="stat__label">产品线</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num"><b data-count="386">386</b><i>项</i></span>
+        <span class="stat__label">授权专利</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num"><b data-count="1200">1200</b><i>+</i></span>
+        <span class="stat__label">项目交付</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 产品与方案 ===== -->
+  <section class="section products" id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">产品与方案 / PRODUCTS</p>
+          <h2 class="section__title" id="productsTitle">四条产品线，覆盖从发电到用电</h2>
+        </div>
+        <a class="text-link" href="pages/products.html">查看全部产品<span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="cards-grid">
+        <article class="p-card reveal">
+          <a class="p-card__media" href="pages/products.html?cat=wind">
+            <img src="assets/img/product-wind.jpg" alt="白色陆上风力发电机机舱与轮毂特写" width="1200" height="900" loading="lazy">
+            <span class="p-card__index">01</span>
+          </a>
+          <div class="p-card__body">
+            <h3 class="p-card__title">陆上风电整机</h3>
+            <p class="p-card__desc">5.X MW 平台，针对低风速与高海拔工况优化，兼顾发电效率与吊装成本。</p>
+            <ul class="tags">
+              <li>5.X MW</li><li>IEC IIA</li><li>智能偏航</li>
+            </ul>
+            <a class="p-card__link" href="#contact">了解方案<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="p-card reveal" style="--d:.08s">
+          <a class="p-card__media" href="pages/products.html?cat=storage">
+            <img src="assets/img/product-storage.jpg" alt="并排摆放的集装箱式液冷储能柜" width="1200" height="900" loading="lazy">
+            <span class="p-card__index">02</span>
+          </a>
+          <div class="p-card__body">
+            <h3 class="p-card__title">工商业储能系统</h3>
+            <p class="p-card__desc">液冷集装箱式设计，支持 2 小时与 4 小时灵活配置，并离网切换时间小于 20 毫秒。</p>
+            <ul class="tags">
+              <li>215 kWh</li><li>液冷</li><li>并离网</li>
+            </ul>
+            <a class="p-card__link" href="#contact">了解方案<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="p-card reveal" style="--d:.16s">
+          <a class="p-card__media" href="pages/products.html?cat=grid">
+            <img src="assets/img/product-grid.jpg" alt="智能变电站户外设备区的开关柜与变压器" width="1200" height="900" loading="lazy">
+            <span class="p-card__index">03</span>
+          </a>
+          <div class="p-card__body">
+            <h3 class="p-card__title">智能配电装备</h3>
+            <p class="p-card__desc">一二次融合开关柜与预制舱变电站，出厂前完成整舱联调，现场安装周期缩短一半。</p>
+            <ul class="tags">
+              <li>12–40.5 kV</li><li>融合终端</li><li>预制舱</li>
+            </ul>
+            <a class="p-card__link" href="#contact">了解方案<span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 热度榜 ===== -->
+  <section class="section hot" id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">热度排行 / TRENDING</p>
+          <h2 class="section__title" id="hotTitle">按真实关注度排出的前三名</h2>
+        </div>
+        <a class="text-link" href="pages/products.html">查看完整产品库<span aria-hidden="true">→</span></a>
+      </div>
+      <div class="p-list" id="hotList"></div>
+      <p class="list-meta" id="hotMeta" style="margin-top:16px"></p>
+    </div>
+  </section>
+
+  <!-- ===== 核心优势 ===== -->
+  <section class="section dark advantage" aria-labelledby="advTitle">
+    <span class="advantage__watermark" aria-hidden="true">HONGYUAN</span>
+    <div class="container">
+      <div class="section__head section__head--dark">
+        <div>
+          <p class="eyebrow eyebrow--light">核心优势 / WHY HONGYUAN</p>
+          <h2 class="section__title" id="advTitle">稳定交付，是我们对项目最实在的承诺</h2>
+        </div>
+      </div>
+
+      <div class="adv-grid">
+        <article class="adv reveal">
+          <span class="adv__no">01</span>
+          <h3 class="adv__title">全链条自主研制</h3>
+          <p class="adv__desc">从叶片模具、变流器到主控系统，核心部件自制率 82%，交付节奏与成本可控。</p>
+        </article>
+        <article class="adv reveal" style="--d:.08s">
+          <span class="adv__no">02</span>
+          <h3 class="adv__title">极端环境验证</h3>
+          <p class="adv__desc">整机通过 -40℃ 低温、8 级风沙与 3500 米高海拔工况验证，沙戈荒场景可直接选型。</p>
+        </article>
+        <article class="adv reveal" style="--d:.16s">
+          <span class="adv__no">03</span>
+          <h3 class="adv__title">交付周期可控</h3>
+          <p class="adv__desc">标准机型 90 天出厂，预制舱变电站 45 天到货，关键节点在合同内锁定时限。</p>
+        </article>
+        <article class="adv reveal" style="--d:.24s">
+          <span class="adv__no">04</span>
+          <h3 class="adv__title">全生命周期服务</h3>
+          <p class="adv__desc">25 年运维承诺，区域备件库 4 小时响应，数字化平台远程诊断先行一步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 项目案例 ===== -->
+  <section class="section cases" id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">项目案例 / PROJECTS</p>
+          <h2 class="section__title" id="casesTitle">在山脊、戈壁与城市之间，逐一落地</h2>
+        </div>
+        <a class="text-link" href="pages/cases.html">查看全部案例<span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="case-grid" id="homeCases">
+        <article class="case reveal">
+          <a class="case__link" href="pages/cases.html">
+            <img src="assets/img/case-wind.jpg" alt="清晨云海中的山地风电基地航拍" width="1400" height="790" loading="lazy">
+            <div class="case__shade" aria-hidden="true"></div>
+            <div class="case__info">
+              <span class="case__tag">山地风电</span>
+              <h3>乌兰察布 200 MW 山地风电项目</h3>
+              <p>内蒙古 · 乌兰察布　|　年发电量 5.2 亿 kWh</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="case reveal" style="--d:.08s">
+          <a class="case__link" href="pages/cases.html">
+            <img src="assets/img/case-storage.jpg" alt="戈壁滩上光伏阵列与储能集装箱基地航拍" width="1400" height="790" loading="lazy">
+            <div class="case__shade" aria-hidden="true"></div>
+            <div class="case__info">
+              <span class="case__tag">储能电站</span>
+              <h3>库布其 400 MWh 储能电站</h3>
+              <p>内蒙古 · 鄂尔多斯　|　调频响应 &lt; 100 ms</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="case reveal" style="--d:.16s">
+          <a class="case__link" href="pages/cases.html">
+            <img src="assets/img/case-grid.jpg" alt="黄昏时分的城市配电网与楼宇灯火" width="1400" height="790" loading="lazy">
+            <div class="case__shade" aria-hidden="true"></div>
+            <div class="case__info">
+              <span class="case__tag">智慧配电</span>
+              <h3>呼和浩特智慧配电网改造</h3>
+              <p>内蒙古 · 呼和浩特　|　覆盖 36 座开闭所</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 新闻动态 ===== -->
+  <section class="section news" id="news" aria-labelledby="newsTitle">
+    <div class="container news__grid">
+      <div class="news__left">
+        <div class="section__head section__head--stack">
+          <div>
+            <p class="eyebrow">新闻动态 / NEWS</p>
+            <h2 class="section__title" id="newsTitle">集团近期动态</h2>
+          </div>
+        </div>
+
+        <ul class="news-list" id="homeNews">
+          <li class="news-item reveal">
+            <a href="#news">
+              <time datetime="2026-11-18">2026.11.18</time>
+              <span class="news-item__cat">产品</span>
+              <h3>6.25 MW 低风速机型完成型式认证</h3>
+              <span class="news-item__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="news-item reveal" style="--d:.06s">
+            <a href="#news">
+              <time datetime="2026-11-06">2026.11.06</time>
+              <span class="news-item__cat">合作</span>
+              <h3>与区域电网公司签署战略合作协议</h3>
+              <span class="news-item__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="news-item reveal" style="--d:.12s">
+            <a href="#news">
+              <time datetime="2026-10-24">2026.10.24</time>
+              <span class="news-item__cat">项目</span>
+              <h3>库布其储能电站通过涉网试验</h3>
+              <span class="news-item__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+        <a class="text-link news__more" href="pages/news.html">查看更多动态<span aria-hidden="true">→</span></a>
+      </div>
+
+      <figure class="video-card reveal" style="--d:.08s">
+        <img src="assets/img/video-poster.jpg" alt="集团宣传片封面：黄昏厂房平台上工作人员的背影" width="1200" height="675" loading="lazy">
+        <div class="video-card__shade" aria-hidden="true"></div>
+        <button class="video-card__play" type="button" id="videoPlay" aria-label="播放集团宣传片" aria-haspopup="dialog" aria-controls="filmModal">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5.5v13l11-6.5Z" fill="currentColor"/></svg>
+        </button>
+        <figcaption class="video-card__cap">
+          <span class="video-card__kicker">集团宣传片</span>
+          <strong>从车间到山脊</strong>
+          <span class="video-card__time" id="videoCardTime">00:10</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 关于我们 ===== -->
+  <section class="section about" id="about" aria-labelledby="aboutTitle">
+    <div class="container about__grid">
+      <figure class="about__media reveal">
+        <img src="assets/img/about-workshop.jpg" alt="重型装备制造车间内部，钢结构厂房与装配工位" width="1400" height="1050" loading="lazy">
+        <figcaption>鸿远集团 · 呼和浩特制造基地总装车间</figcaption>
+      </figure>
+
+      <div class="about__text">
+        <p class="eyebrow">关于我们 / ABOUT</p>
+        <h2 class="section__title" id="aboutTitle">二十三年，只做装备这一件事</h2>
+        <p class="about__p">2003 年成立于呼和浩特，鸿远集团从一台 750 kW 定桨距机组起步，逐步构建起风电、储能、配电与数字运维四条产品线，并在包头、乌兰察布、银川、张家口建成四座制造基地。</p>
+        <p class="about__p">集团现有员工 3800 人，其中研发与工艺人员占 31%，拥有国家级企业技术中心与整机全工况试验台。我们更愿意把精力放在看得见的地方：更低的度电成本、更短的交付周期、更稳的运行表现。</p>
+        <ul class="about__facts">
+          <li><strong>2003</strong><span>创立于呼和浩特</span></li>
+          <li><strong>4 座</strong><span>制造基地</span></li>
+          <li><strong>3800 人</strong><span>员工规模</span></li>
+        </ul>
+        <a class="text-link" href="#about">了解集团概况<span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 客户与伙伴 ===== -->
+  <section class="partners" aria-label="客户与合作伙伴类型">
+    <div class="container partners__inner">
+      <p class="partners__label">长期服务的客户类型</p>
+      <ul class="partners__list">
+        <li>区域电网</li>
+        <li>发电集团</li>
+        <li>新能源开发商</li>
+        <li>EPC 总包方</li>
+        <li>工业园区</li>
+        <li>电力设计院</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 行动号召 ===== -->
+  <section class="cta" id="contact" aria-labelledby="ctaTitle">
+    <div class="container cta__inner">
+      <div>
+        <p class="eyebrow eyebrow--light">CONTACT · 联系我们</p>
+        <h2 class="cta__title" id="ctaTitle">把项目参数发给我们，<br>48 小时内给出选型建议</h2>
+      </div>
+      <div class="cta__actions">
+        <a class="btn btn--light" href="mailto:contact@hongyuan-group.example">提交技术需求</a>
+        <p class="cta__phone">技术热线　<strong>0471-398 6000</strong></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <span class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30" role="presentation">
+            <path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </span>
+      <p>新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p>
+    </div>
+
+    <div class="footer__col">
+      <h3>产品与方案</h3>
+      <ul>
+        <li><a href="#products">陆上风电整机</a></li>
+        <li><a href="#products">工商业储能</a></li>
+        <li><a href="#products">智能配电装备</a></li>
+        <li><a href="#products">数字运维平台</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>关于我们</h3>
+      <ul>
+        <li><a href="#about">集团简介</a></li>
+        <li><a href="#about">制造基地</a></li>
+        <li><a href="#about">资质与认证</a></li>
+        <li><a href="#about">加入我们</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>服务支持</h3>
+      <ul>
+        <li><a href="pages/news-detail.html?id=n-005">选型手册</a></li>
+        <li><a href="#contact">常见问题</a></li>
+        <li><a href="#contact">售后服务</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col footer__col--contact">
+      <h3>联系方式</h3>
+      <p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p>
+      <p>电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <span>© <em data-year>2026</em> 鸿远能源装备集团有限公司</span>
+    <span>蒙ICP备00000000号（示例）</span>
+    <a class="footer__admin" href="admin.html">内容后台（演示）</a><span class="footer__note">本站为课程作业演示站点，企业信息与数据均为虚构示例</span>
+  </div>
+</footer>
+
+<div class="film-modal" id="filmModal" hidden aria-hidden="true">
+  <div class="film-modal__backdrop" data-film-close aria-hidden="true"></div>
+  <div class="film-modal__panel" role="dialog" aria-modal="true" aria-labelledby="filmModalTitle" tabindex="-1">
+    <header class="film-modal__head">
+      <div>
+        <span class="film-modal__kicker">鸿远集团 · 品牌短片</span>
+        <h2 id="filmModalTitle">从车间到山脊</h2>
+      </div>
+      <button class="film-modal__close" type="button" data-film-close aria-label="关闭宣传片">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </button>
+    </header>
+
+    <div class="film-modal__stage">
+      <video id="brandFilm" class="film-modal__video" poster="assets/img/video-poster.jpg" preload="metadata" playsinline controls>
+        <source src="assets/media/brand-film/鸿远集团_从车间到山脊_v01_video_1.mp4" type="video/mp4">
+      </video>
+      <p class="film-modal__status" id="filmStatus" role="status" aria-live="polite" hidden>宣传片加载失败，请刷新页面后重试。</p>
+    </div>
+
+    <footer class="film-modal__foot">
+      <p>从制造车间到山脊风机，记录鸿远对能量转换的持续投入。</p>
+      <span class="film-modal__duration" id="filmDuration">00:10</span>
+    </footer>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
+
+
+
+

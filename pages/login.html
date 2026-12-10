@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录与注册 · 鸿远能源装备集团</title>
+<meta name="description" content="登录后可查看询价单、收藏设备与浏览历史。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">集团总部 · 内蒙古呼和浩特</span>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span class="topbar__item">国家高新技术企业 · 专精特新“小巨人”</span>
+      <span class="topbar__right"><a href="about.html">集团概况</a><a href="contact.html">EN</a><a href="contact.html">服务热线 0471-398 6000</a></span>
+    </div>
+  </div>
+  <div class="nav" id="navBar">
+    <div class="container nav__inner">
+      <a class="brand" href="../index.html" aria-label="鸿远能源装备集团 首页">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 9.5 21.6 24.5h-11.2Z" fill="currentColor" opacity=".2"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+        <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+      </nav>
+      <div class="nav__tools">
+        <a class="icon-btn" href="products.html" aria-label="搜索产品"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <button class="icon-btn" type="button" id="themeBtn" aria-label="切换深色模式" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <a class="quote-btn" href="quote.html"><span>询价清单</span><b class="quote-btn__count" data-quote-count>0</b></a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="drawer__nav" aria-label="移动端导航">
+      <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+      <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+    </nav>
+    <div class="drawer__foot"><p>服务热线</p><strong>0471-398 6000</strong></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__inner">
+      <nav class="breadcrumb" aria-label="当前位置"><a href="../index.html">首页</a><span>/</span><span aria-current="page">登录与注册</span></nav>
+      <h1>客户账号</h1>
+      <p class="page-head__desc">账号仅用于本机演示：注册信息与登录态保存在浏览器 localStorage，不上传任何服务器。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:clamp(28px,3.4vw,44px) clamp(56px,7vw,96px)">
+    <div class="container">
+      <div class="auth">
+        <aside class="auth__aside">
+          <img src="../assets/img/control-center.jpg" alt="集控中心值班场景">
+          <div>
+            <h2>把选型、清单与历史<br>收在同一个账号里</h2>
+            <p>登录后可查看历史询价单、收藏的设备与最近浏览记录，换设备后可重新注册（纯静态站点不跨设备同步）。</p>
+          </div>
+        </aside>
+
+        <div class="auth__panel">
+          <div class="auth__tabs" role="tablist">
+            <button type="button" role="tab" class="is-active" data-auth="login" aria-selected="true">登录</button>
+            <button type="button" role="tab" data-auth="register" aria-selected="false">注册</button>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="loginAccount">手机号或邮箱<i>*</i></label>
+              <input type="text" id="loginAccount" autocomplete="username" placeholder="注册时使用的手机号或邮箱">
+              <span class="field__err" data-err="loginAccount"></span>
+            </div>
+            <div class="field">
+              <label for="loginPwd">密码<i>*</i></label>
+              <input type="password" id="loginPwd" autocomplete="current-password" placeholder="至少 6 位">
+              <span class="field__err" data-err="loginPwd"></span>
+            </div>
+            <button class="btn--solid" type="submit" style="width:100%">登录</button>
+            <p class="auth__note">还没有账号？点击上方“注册”，30 秒即可完成。</p>
+          </form>
+
+          <form id="registerForm" novalidate hidden>
+            <div class="field">
+              <label for="regCompany">公司名称<i>*</i></label>
+              <input type="text" id="regCompany" autocomplete="organization" placeholder="例：内蒙古某某新能源有限公司">
+              <span class="field__err" data-err="regCompany"></span>
+            </div>
+            <div class="field">
+              <label for="regName">联系人<i>*</i></label>
+              <input type="text" id="regName" autocomplete="name" placeholder="您的姓名">
+              <span class="field__err" data-err="regName"></span>
+            </div>
+            <div class="field">
+              <label for="regPhone">手机号<i>*</i></label>
+              <input type="tel" id="regPhone" autocomplete="tel" placeholder="11 位手机号">
+              <span class="field__err" data-err="regPhone"></span>
+            </div>
+            <div class="field">
+              <label for="regEmail">电子邮箱<i>*</i></label>
+              <input type="email" id="regEmail" autocomplete="email" placeholder="用于找回与接收报价">
+              <span class="field__err" data-err="regEmail"></span>
+            </div>
+            <div class="field">
+              <label for="regPwd">密码<i>*</i></label>
+              <input type="password" id="regPwd" autocomplete="new-password" placeholder="6–20 位，建议字母 + 数字">
+              <span class="field__err" data-err="regPwd"></span>
+            </div>
+            <div class="field">
+              <label for="regPwd2">确认密码<i>*</i></label>
+              <input type="password" id="regPwd2" autocomplete="new-password" placeholder="再输入一次">
+              <span class="field__err" data-err="regPwd2"></span>
+            </div>
+            <button class="btn--solid" type="submit" style="width:100%">注册并登录</button>
+            <p class="auth__note">密码经哈希后保存在本机，登录态以 token 字符串形式存放；纯静态站点无法实现跨设备的真实账号体系。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <span class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </span>
+      <p>新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p>
+    </div>
+    <div class="footer__col"><h3>产品与方案</h3><ul><li><a href="products.html?cat=wind">陆上风电整机</a></li><li><a href="products.html?cat=storage">储能系统</a></li><li><a href="products.html?cat=grid">智能配电装备</a></li><li><a href="products.html?cat=digital">数字运维</a></li></ul></div>
+    <div class="footer__col"><h3>关于我们</h3><ul><li><a href="about.html">集团简介</a></li><li><a href="about.html#base">制造基地</a></li><li><a href="about.html#cert">资质与认证</a></li><li><a href="contact.html">加入我们</a></li></ul></div>
+    <div class="footer__col"><h3>服务支持</h3><ul><li><a href="news-detail.html?id=n-005">选型手册</a></li><li><a href="contact.html#faq">常见问题</a></li><li><a href="contact.html">售后服务</a></li><li><a href="contact.html">联系我们</a></li></ul></div>
+    <div class="footer__col footer__col--contact"><h3>联系方式</h3><p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p><p>电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <em data-year>2026</em> 鸿远能源装备集团有限公司</span>
+    <span>蒙ICP备00000000号（示例）</span>
+    <a class="footer__admin" href="../admin.html">内容后台（演示）</a><span class="footer__note">本站为课程作业演示站点，企业信息与数据均为虚构示例</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var HY = window.HY;
+  var loginForm = document.getElementById('loginForm');
+  var regForm = document.getElementById('registerForm');
+
+  document.querySelector('.auth__tabs').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-auth]');
+    if (!btn) return;
+    HY.$$('button[data-auth]').forEach(function (b) {
+      b.classList.toggle('is-active', b === btn);
+      b.setAttribute('aria-selected', String(b === btn));
+    });
+    var mode = btn.getAttribute('data-auth');
+    loginForm.hidden = mode !== 'login';
+    regForm.hidden = mode !== 'register';
+  });
+
+  /* 哈希：优先用 SHA-256，环境不支持时退化为演示哈希（不用于真实安全场景） */
+  function hash(text) {
+    if (window.crypto && window.crypto.subtle && window.isSecureContext) {
+      var buf = new TextEncoder().encode(text);
+      return window.crypto.subtle.digest('SHA-256', buf).then(function (out) {
+        return Array.prototype.map.call(new Uint8Array(out), function (b) {
+          return ('00' + b.toString(16)).slice(-2);
+        }).join('');
+      });
+    }
+    var h = 0x811c9dc5;
+    for (var i = 0; i < text.length; i++) {
+      h ^= text.charCodeAt(i);
+      h = (h * 0x01000193) >>> 0;
+    }
+    return Promise.resolve('demo' + h.toString(16));
+  }
+
+  function setErr(name, msg) {
+    var input = document.getElementById(name);
+    var box = document.querySelector('[data-err="' + name + '"]');
+    if (input) input.classList.toggle('is-error', !!msg);
+    if (box) box.textContent = msg || '';
+    return !msg;
+  }
+
+  function users() {
+    var list = HY.read('hy:users', []);
+    return Array.isArray(list) ? list : [];
+  }
+
+  function signIn(user) {
+    var token = 'tk_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+    HY.write(HY.keys.user, {
+      company: user.company, name: user.name, phone: user.phone, email: user.email,
+      account: user.account, registeredAt: user.registeredAt
+    });
+    try { localStorage.setItem(HY.keys.token, token); } catch (e) {}
+    HY.toast('登录成功，正在进入用户中心');
+    setTimeout(function () { location.href = 'user.html'; }, 700);
+  }
+
+  loginForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var account = document.getElementById('loginAccount').value.trim();
+    var pwd = document.getElementById('loginPwd').value;
+
+    var ok = true;
+    if (!account) ok = setErr('loginAccount', '请填写手机号或邮箱') && ok;
+    if (!pwd || pwd.length < 6) ok = setErr('loginPwd', '密码至少 6 位') && ok;
+    if (!ok) return;
+
+    var found = users().filter(function (u) { return u.account === account; })[0];
+    if (!found) {
+      setErr('loginAccount', '该账号尚未注册');
+      HY.toast('未找到该账号，请先注册');
+      return;
+    }
+    hash(pwd + '|' + found.salt).then(function (digest) {
+      if (digest !== found.hash) {
+        setErr('loginPwd', '密码不正确');
+        HY.toast('密码不正确');
+        return;
+      }
+      signIn(found);
+    });
+  });
+
+  regForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var company = document.getElementById('regCompany').value.trim();
+    var name = document.getElementById('regName').value.trim();
+    var phone = document.getElementById('regPhone').value.trim();
+    var email = document.getElementById('regEmail').value.trim();
+    var pwd = document.getElementById('regPwd').value;
+    var pwd2 = document.getElementById('regPwd2').value;
+
+    var ok = true;
+    ok = setErr('regCompany', company.length >= 2 ? '' : '请填写完整的公司名称') && ok;
+    ok = setErr('regName', name.length >= 2 ? '' : '请填写联系人姓名') && ok;
+    ok = setErr('regPhone', /^1[3-9]\d{9}$/.test(phone) ? '' : '请填写 11 位手机号') && ok;
+    ok = setErr('regEmail', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? '' : '邮箱格式不正确') && ok;
+    ok = setErr('regPwd', (pwd.length >= 6 && pwd.length <= 20) ? '' : '密码需 6–20 位') && ok;
+    ok = setErr('regPwd2', pwd2 === pwd ? '' : '两次输入的密码不一致') && ok;
+    if (!ok) { HY.toast('请检查标红的表单项'); return; }
+
+    var list = users();
+    var account = phone;
+    if (list.some(function (u) { return u.account === account; })) {
+      setErr('regPhone', '该手机号已注册，请直接登录');
+      return;
+    }
+
+    var salt = 's' + Math.random().toString(36).slice(2, 10);
+    hash(pwd + '|' + salt).then(function (digest) {
+      var user = {
+        account: account, company: company, name: name, phone: phone, email: email,
+        salt: salt, hash: digest, registeredAt: new Date().toISOString()
+      };
+      list.push(user);
+      HY.write('hy:users', list);
+      signIn(user);
+    });
+  });
+
+  // 已登录时直接进入用户中心
+  if (HY.currentUser()) {
+    var tip = document.createElement('p');
+    tip.className = 'auth__note';
+    tip.innerHTML = '当前已登录，可直接前往 <a href="user.html" style="color:var(--gold)">用户中心</a>。';
+    document.querySelector('.auth__panel').prepend(tip);
+  }
+})();
+</script>
+</body>
+</html>
+
+
+

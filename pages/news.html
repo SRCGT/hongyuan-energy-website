@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新闻动态 · 鸿远能源装备集团</title>
+<meta name="description" content="集团新闻、产品动态、项目进展与行业观察。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">集团总部 · 内蒙古呼和浩特</span>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span class="topbar__item">国家高新技术企业 · 专精特新“小巨人”</span>
+      <span class="topbar__right"><a href="about.html">集团概况</a><a href="contact.html">EN</a><a href="contact.html">服务热线 0471-398 6000</a></span>
+    </div>
+  </div>
+  <div class="nav" id="navBar">
+    <div class="container nav__inner">
+      <a class="brand" href="../index.html" aria-label="鸿远能源装备集团 首页">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 9.5 21.6 24.5h-11.2Z" fill="currentColor" opacity=".2"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+        <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+      </nav>
+      <div class="nav__tools">
+        <a class="icon-btn" href="products.html" aria-label="搜索产品"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <button class="icon-btn" type="button" id="themeBtn" aria-label="切换深色模式" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <a class="quote-btn" href="quote.html"><span>询价清单</span><b class="quote-btn__count" data-quote-count>0</b></a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="drawer__nav" aria-label="移动端导航">
+      <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+      <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+    </nav>
+    <div class="drawer__foot"><p>服务热线</p><strong>0471-398 6000</strong></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__inner">
+      <nav class="breadcrumb" aria-label="当前位置"><a href="../index.html">首页</a><span>/</span><span aria-current="page">新闻动态</span></nav>
+      <h1>新闻动态</h1>
+      <p class="page-head__desc">集团的交付进展、产品迭代与行业判断，都在这里按时间归档。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:clamp(28px,3.4vw,44px) clamp(56px,7vw,96px)">
+    <div class="container">
+      <div class="toolbar">
+        <div class="filters" id="newsFilters">
+          <span class="filters__label">栏目</span>
+          <button class="chip is-active" type="button" data-cat="">全部</button>
+          <button class="chip" type="button" data-cat="集团新闻">集团新闻</button>
+          <button class="chip" type="button" data-cat="产品动态">产品动态</button>
+          <button class="chip" type="button" data-cat="项目进展">项目进展</button>
+          <button class="chip" type="button" data-cat="行业观察">行业观察</button>
+        </div>
+        <div class="toolbar__right">
+          <form class="search-box" id="newsSearch" role="search">
+            <label for="nkw" style="position:absolute;left:-9999px">搜索新闻</label>
+            <input type="search" id="nkw" placeholder="搜索标题或关键词" autocomplete="off">
+            <button type="submit" aria-label="搜索"><svg viewBox="0 0 24 24" width="17" height="17"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          </form>
+        </div>
+      </div>
+
+      <p class="list-meta" id="newsMeta">正在加载…</p>
+      <div class="n-list" id="newsList"></div>
+      <div class="load-more-wrap"><button class="load-more" type="button" id="loadMore" hidden>加载更多</button></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <span class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </span>
+      <p>新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p>
+    </div>
+    <div class="footer__col"><h3>产品与方案</h3><ul><li><a href="products.html?cat=wind">陆上风电整机</a></li><li><a href="products.html?cat=storage">储能系统</a></li><li><a href="products.html?cat=grid">智能配电装备</a></li><li><a href="products.html?cat=digital">数字运维</a></li></ul></div>
+    <div class="footer__col"><h3>关于我们</h3><ul><li><a href="about.html">集团简介</a></li><li><a href="about.html#base">制造基地</a></li><li><a href="about.html#cert">资质与认证</a></li><li><a href="contact.html">加入我们</a></li></ul></div>
+    <div class="footer__col"><h3>服务支持</h3><ul><li><a href="news-detail.html?id=n-005">选型手册</a></li><li><a href="contact.html#faq">常见问题</a></li><li><a href="contact.html">售后服务</a></li><li><a href="contact.html">联系我们</a></li></ul></div>
+    <div class="footer__col footer__col--contact"><h3>联系方式</h3><p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p><p>电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <em data-year>2026</em> 鸿远能源装备集团有限公司</span>
+    <span>蒙ICP备00000000号（示例）</span>
+    <a class="footer__admin" href="../admin.html">内容后台（演示）</a><span class="footer__note">本站为课程作业演示站点，企业信息与数据均为虚构示例</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/data.js"></script>
+<script>
+(function () {
+  'use strict';
+  var HY = window.HY, D = window.HYData;
+  var state = { category: '', keyword: '', visible: 6, pageSize: 6 };
+  var all = [];
+  var listEl = document.getElementById('newsList');
+  var metaEl = document.getElementById('newsMeta');
+  var moreBtn = document.getElementById('loadMore');
+
+  D.getNews().then(function (list) {
+    all = (list || []).slice().sort(function (a, b) {
+      if (!!b.isTop !== !!a.isTop) return b.isTop ? 1 : -1;
+      return new Date(b.date) - new Date(a.date);
+    });
+    render();
+  });
+
+  document.getElementById('newsFilters').addEventListener('click', function (e) {
+    var chip = e.target.closest('.chip');
+    if (!chip) return;
+    HY.$$('.chip', this).forEach(function (n) { n.classList.remove('is-active'); });
+    chip.classList.add('is-active');
+    state.category = chip.getAttribute('data-cat');
+    state.visible = state.pageSize;
+    render();
+  });
+
+  document.getElementById('newsSearch').addEventListener('submit', function (e) {
+    e.preventDefault();
+    state.keyword = document.getElementById('nkw').value.trim();
+    state.visible = state.pageSize;
+    render();
+  });
+
+  moreBtn.addEventListener('click', function () {
+    state.visible += state.pageSize;
+    render();
+  });
+
+  function render() {
+    var list = all.filter(function (n) {
+      var okCat = !state.category || n.category === state.category;
+      var okKw = !state.keyword || (n.title + n.summary).indexOf(state.keyword) > -1;
+      return okCat && okKw;
+    });
+    if (!list.length) {
+      listEl.innerHTML = '<p class="p-empty"><strong>没有匹配的报道</strong>换一个栏目或关键词试试。</p>';
+      metaEl.textContent = '共 0 条';
+      moreBtn.hidden = true;
+      return;
+    }
+    var shown = list.slice(0, state.visible);
+    listEl.innerHTML = shown.map(function (n) {
+      return '<article class="n-item"><a href="news-detail.html?id=' + encodeURIComponent(n.id) + '">' +
+        '<img src="' + HY.imgUrl(n.cover) + '" alt="' + HY.escapeHtml(n.title) + '" loading="lazy">' +
+        '<div class="n-item__body">' +
+          '<div class="n-item__meta"><span class="n-item__cat">' + HY.escapeHtml(n.category) + '</span><time datetime="' + n.date + '">' + HY.dateText(n.date) + '</time>' +
+          (n.isTop ? '<span class="n-item__top">置顶</span>' : '') + '<span>阅读 ' + n.views + '</span></div>' +
+          '<h3>' + HY.highlight(n.title, state.keyword) + '</h3>' +
+          '<p>' + HY.highlight(n.summary, state.keyword) + '</p>' +
+        '</div></a></article>';
+    }).join('');
+    metaEl.textContent = '共 ' + list.length + ' 条，当前显示 ' + shown.length + ' 条';
+    moreBtn.hidden = shown.length >= list.length;
+  }
+})();
+</script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,8 @@
+{
+  "meta": { "updated": "2026-11-24", "version": "1.0", "interval": 6000 },
+  "list": [
+    { "id": "b1", "order": 1, "title": "以装备之力，托举每一度绿电", "subtitle": "风电整机 · 储能系统 · 智能配电 · 数字运维", "image": "assets/img/hero-windfarm.jpg", "link": "pages/products.html", "cta": "浏览产品与方案" },
+    { "id": "b2", "order": 2, "title": "5 MWh 集装箱储能，整舱预制交付", "subtitle": "出厂完成舱内联调，现场只做就位与并网", "image": "assets/img/case-storage.jpg", "link": "pages/product-detail.html?id=HY-E5000", "cta": "查看 HY-E5000" },
+    { "id": "b3", "order": 3, "title": "沙戈荒大基地的 6.25 MW 平台", "subtitle": "单机容量与运输边界做了平衡，适配既有吊装资源", "image": "assets/img/product-windfarm.jpg", "link": "pages/product-detail.html?id=HY-W6250", "cta": "查看 HY-6.25/172" }
+  ]
+}

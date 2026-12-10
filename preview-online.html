@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鸿远能源装备集团 · 官网首页视觉稿</title>
+<style>
+:root{--ink:#0d1b26;--paper:#f4f1ea;--gold:#a97f45;--gold2:#c6a678;--text:#1a2531;--soft:#48535f;--muted:#76818d;--line:#e2dbcf;--serif:"Noto Serif SC","Songti SC","SimSun",serif;--sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.75 var(--sans);color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:100%;max-width:1280px;margin:0 auto;padding:0 44px}
+.eye{display:block;margin-bottom:14px;font-size:12px;letter-spacing:.26em;color:var(--gold)}
+.eye.light{color:var(--gold2)}
+.h2{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,42px);line-height:1.34}
+.link{flex:none;font-size:14px;letter-spacing:.06em;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:5px;transition:.3s}
+.link:hover{color:var(--gold);border-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;font-size:14.5px;letter-spacing:.1em;transition:.35s}
+.btn.light{background:var(--paper);color:#12202c}
+.btn.light:hover{background:#fff;transform:translateY(-2px)}
+.btn.ghost{border:1px solid rgba(255,255,255,.45);color:var(--paper)}
+.btn.ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+/* header */
+.hd{position:fixed;left:0;right:0;top:0;z-index:100;color:var(--paper);transition:.4s}
+.hd.solid{background:#fff;color:var(--text);box-shadow:0 1px 0 var(--line),0 14px 34px -30px rgba(13,27,38,.6)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px;transition:.4s}
+.hd.solid .hd-in{height:68px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo i{display:grid;place-items:center;width:34px;height:34px;font-style:normal;font-family:var(--serif);font-size:17px;border:1px solid currentColor;opacity:.9}
+.logo b{font-family:var(--serif);font-size:19px;letter-spacing:.12em;font-weight:600;display:block;line-height:1.2}
+.logo em{font-style:normal;font-size:9px;letter-spacing:.2em;opacity:.6}
+.nav{display:flex;gap:30px}
+.nav a{position:relative;font-size:14.5px;letter-spacing:.08em;opacity:.86;padding:6px 0}
+.nav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:.4s}
+.nav a:hover:after,.nav a.on:after{transform:scaleX(1)}
+.tools{display:flex;align-items:center;gap:12px}
+.ib{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;font-size:15px;transition:.3s}
+.ib:hover{background:rgba(255,255,255,.14)}
+.hd.solid .ib:hover{background:var(--paper)}
+.quote{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;font-size:13px;border:1px solid rgba(255,255,255,.3);transition:.3s}
+.quote b{display:grid;place-items:center;min-width:19px;height:19px;border-radius:20px;background:var(--gold2);color:#12202c;font-size:11px}
+.hd.solid .quote{border-color:var(--line)}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:var(--paper);overflow:hidden;padding-top:120px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 62%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,17,25,.92),rgba(8,17,25,.62) 40%,rgba(8,17,25,.16) 72%,rgba(8,17,25,.34)),linear-gradient(0deg,rgba(8,17,25,.75),rgba(8,17,25,0) 46%)}
+.hero-in{position:relative;z-index:2;width:100%;padding-bottom:76px}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5.4vw,76px);line-height:1.16;letter-spacing:.02em;margin:4px 0 24px}
+.hero p{max-width:560px;font-size:15.5px;line-height:1.9;color:rgba(244,241,234,.82)}
+.acts{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.hmeta{display:flex;align-items:center;gap:16px;margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:12.5px;letter-spacing:.1em;color:rgba(244,241,234,.7)}
+/* stats */
+.stats{background:var(--paper);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:0 44px}
+.stat{padding:40px 0 36px 30px;border-left:1px solid var(--line)}
+.stat:first-child{border:0;padding-left:0}
+.stat b{font-family:var(--serif);font-size:44px;font-weight:600;line-height:1}
+.stat i{font-style:normal;font-size:14px;color:var(--gold);margin-left:5px}
+.stat span{display:block;margin-top:10px;font-size:12.5px;letter-spacing:.18em;color:var(--muted)}
+/* section */
+.sec{padding:clamp(60px,7.5vw,116px) 0}
+.sec.paper{background:var(--paper)}
+.sec.dark{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:clamp(34px,4.4vw,60px)}
+/* products */
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pc{border:1px solid #eeeae2;transition:.4s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 18px 46px -28px rgba(13,27,38,.38)}
+.pm{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eae4d8}
+.pm img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.pc:hover .pm img{transform:scale(1.05)}
+.pm b{position:absolute;left:0;top:0;width:50px;height:50px;display:grid;place-items:center;background:rgba(13,27,38,.82);color:var(--paper);font-family:var(--serif);font-size:13px;font-weight:400;letter-spacing:.1em}
+.pb{padding:24px 24px 28px}
+.pb h3{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:.04em}
+.pb p{margin-top:10px;font-size:13.8px;line-height:1.85;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags li{padding:4px 10px;font-size:11.5px;color:var(--muted);background:var(--paper);border:1px solid #eeeae2}
+.pb a{display:inline-flex;gap:6px;align-items:center;margin-top:20px;font-size:13.5px;color:var(--text)}
+.pb a span{color:var(--gold)}
+/* advantage */
+.adv{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;position:relative}
+.adv article{padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
+.adv b{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--gold2);font-weight:400}
+.adv h3{margin-top:16px;font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.05em}
+.adv p{margin-top:10px;font-size:13.5px;line-height:1.9;color:rgba(244,241,234,.66)}
+/* cases */
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.case{position:relative;overflow:hidden;aspect-ratio:16/11;background:#0d1b26}
+.case img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.case:hover img{transform:scale(1.06)}
+.case:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,25,.9),rgba(8,17,25,.3) 48%,rgba(8,17,25,.05))}
+.case div{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:24px;color:var(--paper)}
+.case span{display:inline-block;margin-bottom:10px;padding:3px 9px;font-size:11px;letter-spacing:.14em;border:1px solid rgba(255,255,255,.32)}
+.case h3{font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.5}
+.case p{margin-top:8px;font-size:12px;color:rgba(244,241,234,.72)}
+/* news */
+.ng{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px)}
+.nl{border-top:1px solid var(--line)}
+.nl li{border-bottom:1px solid var(--line)}
+.nl a{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:16px;padding:20px 0;transition:.35s}
+.nl a:hover{padding-left:8px}
+.nl time{font-family:var(--serif);font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.nl h3{font-size:15.5px;font-weight:400;line-height:1.6}
+.nl i{font-style:normal;color:var(--muted)}
+.nl a:hover h3,.nl a:hover i{color:var(--gold)}
+.vc{position:relative;overflow:hidden;background:#0d1b26}
+.vc img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.vc:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,17,25,.88),rgba(8,17,25,.1) 62%)}
+.vc button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border:1px solid rgba(244,241,234,.55);border-radius:50%;color:var(--paper);font-size:18px;z-index:2;transition:.35s}
+.vc button:hover{background:rgba(244,241,234,.16);transform:translate(-50%,-50%) scale(1.06)}
+.vc figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px;color:var(--paper)}
+.vc figcaption em{font-style:normal;font-size:11px;letter-spacing:.2em;color:var(--gold2)}
+.vc figcaption strong{display:block;margin-top:6px;font-family:var(--serif);font-size:19px;font-weight:600}
+.vc figcaption span{font-size:11.5px;color:rgba(244,241,234,.6)}
+.vfilm{position:fixed;inset:0;z-index:99;display:none;place-items:center;padding:24px;background:rgba(4,10,16,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.vfilm.on{display:grid}
+.vfilm video{width:min(1100px,100%);max-height:80vh;background:#000;border:1px solid rgba(198,166,120,.3);box-shadow:0 40px 120px rgba(0,0,0,.6)}
+.vfilm button{position:fixed;top:20px;right:20px;z-index:2;display:grid;place-items:center;width:44px;height:44px;color:#f4f1ea;font-size:24px;line-height:1;border:1px solid rgba(244,241,234,.3);border-radius:50%;background:rgba(8,17,25,.5)}
+.vfilm button:hover{border-color:var(--gold);color:var(--gold2)}
+/* about */
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,78px);align-items:center}
+.ag figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ag figcaption{margin-top:12px;font-size:12px;color:var(--muted)}
+.ag p{margin-top:18px;font-size:14.8px;line-height:1.95;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts strong{display:block;font-family:var(--serif);font-size:25px;font-weight:600}
+.facts span{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+/* cta + footer */
+.cta{background:var(--ink);color:var(--paper);padding:clamp(54px,6.5vw,92px) 0;position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;right:-10%;top:-40%;width:60%;height:220%;background:radial-gradient(circle,rgba(198,166,120,.16),transparent 62%)}
+.cta .wrap{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:36px;flex-wrap:wrap}
+.cta h2{font-family:var(--serif);font-weight:600;font-size:clamp(25px,3.1vw,44px);line-height:1.36}
+.cta small{display:block;margin-top:16px;font-size:13px;letter-spacing:.08em;color:rgba(244,241,234,.66)}
+.ft{background:#0a151f;color:rgba(244,241,234,.72)}
+.ft .wrap{display:grid;grid-template-columns:1.6fr repeat(3,.8fr) 1.2fr;gap:clamp(26px,3.2vw,54px);padding:clamp(44px,5.6vw,76px) 44px}
+.ft h3{font-size:13px;font-weight:500;letter-spacing:.16em;color:rgba(244,241,234,.92);margin-bottom:18px}
+.ft li{margin-bottom:11px}
+.ft a{font-size:13px;color:rgba(244,241,234,.56)}
+.ft a:hover{color:var(--gold2)}
+.ft p{font-size:13px;line-height:1.9;color:rgba(244,241,234,.54)}
+.ft-b{display:flex;flex-wrap:wrap;gap:10px 26px;padding:22px 0;font-size:12px;color:rgba(244,241,234,.4);border-top:1px solid rgba(255,255,255,.1)}
+.ft-b span:last-child{margin-left:auto}
+/* responsive */
+@media(max-width:1024px){.nav,.quote span{display:none}.adv{grid-template-columns:1fr 1fr;gap:32px}.ag{grid-template-columns:1fr}.ft .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.wrap{padding:0 22px}.hd-in{height:64px}.hero{min-height:88vh;padding-top:80px}.hero-in{padding-bottom:52px}.hero h1{font-size:clamp(30px,8.4vw,44px)}.acts .btn{flex:1 1 46%}.hmeta{flex-wrap:wrap;font-size:11.5px}.stats .wrap{grid-template-columns:1fr 1fr;padding:0 22px}.stat{padding:26px 0 24px;border-left:0;border-top:1px solid var(--line)}.stat:nth-child(2n){padding-left:22px;border-left:1px solid var(--line)}.pg,.cg,.ng{grid-template-columns:1fr}.pm{aspect-ratio:16/10}.head{flex-direction:column;align-items:flex-start;gap:16px}.facts{grid-template-columns:1fr}.cta .wrap{align-items:flex-start}.ft .wrap{grid-template-columns:1fr 1fr;padding:44px 22px}.ft-b span:last-child{margin-left:0;width:100%}}
+@media(max-width:480px){.wrap{padding:0 18px}.hero{min-height:560px}.acts .btn{flex:1 1 100%;min-height:46px}.pm{aspect-ratio:4/3}.adv{grid-template-columns:1fr}.ft .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="#top"><i>鸿</i><span><b>鸿远集团</b><em>HONGYUAN GROUP</em></span></a>
+    <nav class="nav"><a href="#top" class="on">首页</a><a href="#products">产品与方案</a><a href="#cases">项目案例</a><a href="#about">关于我们</a><a href="#news">新闻动态</a><a href="#contact">联系我们</a></nav>
+    <div class="tools">
+      <button class="ib" aria-label="搜索">⌕</button>
+      <button class="ib" aria-label="深色模式" id="themeBtn">☾</button>
+      <a class="quote" href="#contact"><span>询价清单</span><b>0</b></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img src="https://aka.doubaocdn.com/s/5ce2G7XaRM" alt="黄昏山谷风电场">
+    <div class="wrap hero-in">
+      <span class="eye light">新能源装备 · 系统解决方案</span>
+      <h1>以装备之力<br>托举每一度绿电</h1>
+      <p>鸿远集团深耕新能源装备制造二十三年，以风电整机、储能系统、智能配电与数字运维，为全国 1200 余个能源项目提供从设备到并网的全链条支撑。</p>
+      <div class="acts"><a class="btn light" href="#products">浏览产品与方案</a><a class="btn ghost" href="#contact">预约技术交流</a></div>
+      <div class="hmeta"><span>集团总部 · 内蒙古呼和浩特</span><span>—</span><span>4 大制造基地 · 25 年运维承诺</span></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap">
+      <div class="stat"><b>23</b><i>年</i><span>行业深耕</span></div>
+      <div class="stat"><b>4</b><i>大</i><span>产品线</span></div>
+      <div class="stat"><b>386</b><i>项</i><span>授权专利</span></div>
+      <div class="stat"><b>1200</b><i>+</i><span>项目交付</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="products">
+    <div class="wrap">
+      <div class="head"><div><span class="eye">产品与方案 / PRODUCTS</span><h2 class="h2">四条产品线，覆盖从发电到用电</h2></div><a class="link" href="#products">查看全部产品 →</a></div>
+      <div class="pg">
+        <article class="pc"><div class="pm"><img src="https://aka.doubaocdn.com/s/1DPqwBcDsA" alt="陆上风电整机" loading="lazy"><b>01</b></div><div class="pb"><h3>陆上风电整机</h3><p>5.X MW 平台，针对低风速与高海拔工况优化，兼顾发电效率与吊装成本。</p><ul class="tags"><li>5.X MW</li><li>IEC IIA</li><li>智能偏航</li></ul><a href="#contact">了解方案 <span>→</span></a></div></article>
+        <article class="pc"><div class="pm"><img src="https://aka.doubaocdn.com/s/UIiDV4VQtM" alt="工商业储能系统" loading="lazy"><b>02</b></div><div class="pb"><h3>工商业储能系统</h3><p>液冷集装箱式设计，支持 2 小时与 4 小时灵活配置，并离网切换小于 20 毫秒。</p><ul class="tags"><li>215 kWh</li><li>液冷</li><li>并离网</li></ul><a href="#contact">了解方案 <span>→</span></a></div></article>
+        <article class="pc"><div class="pm"><img src="https://aka.doubaocdn.com/s/U8wOqvzGxR" alt="智能配电装备" loading="lazy"><b>03</b></div><div class="pb"><h3>智能配电装备</h3><p>一二次融合开关柜与预制舱变电站，出厂前完成整舱联调，现场安装周期缩短一半。</p><ul class="tags"><li>12–40.5 kV</li><li>融合终端</li><li>预制舱</li></ul><a href="#contact">了解方案 <span>→</span></a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="wrap">
+      <div class="head"><div><span class="eye light">核心优势 / WHY HONGYUAN</span><h2 class="h2">稳定交付，是我们对项目最实在的承诺</h2></div></div>
+      <div class="adv">
+        <article><b>01</b><h3>全链条自主研制</h3><p>从叶片模具、变流器到主控系统，核心部件自制率 82%，交付节奏与成本可控。</p></article>
+        <article><b>02</b><h3>极端环境验证</h3><p>整机通过 -40℃ 低温、8 级风沙与 3500 米高海拔工况验证，沙戈荒场景可直接选型。</p></article>
+        <article><b>03</b><h3>交付周期可控</h3><p>标准机型 90 天出厂，预制舱变电站 45 天到货，关键节点在合同内锁定时限。</p></article>
+        <article><b>04</b><h3>全生命周期服务</h3><p>25 年运维承诺，区域备件库 4 小时响应，数字化平台远程诊断先行一步。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec paper" id="cases">
+    <div class="wrap">
+      <div class="head"><div><span class="eye">项目案例 / PROJECTS</span><h2 class="h2">在山脊、戈壁与城市之间，逐一落地</h2></div><a class="link" href="#cases">查看全部案例 →</a></div>
+      <div class="cg">
+        <a class="case" href="#cases"><img src="https://aka.doubaocdn.com/s/OP6vLHvauL" alt="乌兰察布山地风电" loading="lazy"><div><span>山地风电</span><h3>乌兰察布 200 MW 山地风电项目</h3><p>内蒙古 · 乌兰察布　|　年发电量 5.2 亿 kWh</p></div></a>
+        <a class="case" href="#cases"><img src="https://aka.doubaocdn.com/s/3HUFboKsR2" alt="库布其储能电站" loading="lazy"><div><span>储能电站</span><h3>库布其 400 MWh 储能电站</h3><p>内蒙古 · 鄂尔多斯　|　调频响应 &lt; 100 ms</p></div></a>
+        <a class="case" href="#cases"><img src="https://aka.doubaocdn.com/s/vlPsUoWI8o" alt="呼和浩特智慧配电网" loading="lazy"><div><span>智慧配电</span><h3>呼和浩特智慧配电网改造</h3><p>内蒙古 · 呼和浩特　|　覆盖 36 座开闭所</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="news">
+    <div class="wrap ng">
+      <div>
+        <div class="head"><div><span class="eye">新闻动态 / NEWS</span><h2 class="h2">集团近期动态</h2></div></div>
+        <ul class="nl">
+          <li><a href="#news"><time datetime="2026-11-18">2026.11.18</time><h3>6.25 MW 低风速机型完成型式认证</h3><i>→</i></a></li>
+          <li><a href="#news"><time datetime="2026-11-06">2026.11.06</time><h3>与区域电网公司签署战略合作协议</h3><i>→</i></a></li>
+          <li><a href="#news"><time datetime="2026-10-24">2026.10.24</time><h3>库布其储能电站通过涉网试验</h3><i>→</i></a></li>
+        </ul>
+        <a class="link" style="display:inline-block;margin-top:26px" href="#news">查看更多动态 →</a>
+      </div>
+      <figure class="vc"><img src="https://aka.doubaocdn.com/s/IHLxVYigAd" alt="集团宣传片封面" loading="lazy"><button aria-label="播放宣传片" id="playBtn">▶</button><figcaption><em>集团宣传片</em><strong>从车间到山脊</strong><span>00:10</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec paper" id="about">
+    <div class="wrap ag">
+      <figure><img src="https://aka.doubaocdn.com/s/EgVUh1iueC" alt="总装车间" loading="lazy"><figcaption>鸿远集团 · 呼和浩特制造基地总装车间</figcaption></figure>
+      <div>
+        <span class="eye">关于我们 / ABOUT</span>
+        <h2 class="h2">二十三年，只做装备这一件事</h2>
+        <p>2003 年成立于呼和浩特，鸿远集团从一台 750 kW 定桨距机组起步，逐步构建起风电、储能、配电与数字运维四条产品线，并在包头、乌兰察布、银川、张家口建成四座制造基地。</p>
+        <p>集团现有员工 3800 人，研发与工艺人员占 31%，拥有国家级企业技术中心与整机全工况试验台。我们更愿意把精力放在看得见的地方：更低的度电成本、更短的交付周期、更稳的运行表现。</p>
+        <div class="facts"><div><strong>2003</strong><span>创立于呼和浩特</span></div><div><strong>4 座</strong><span>制造基地</span></div><div><strong>3800 人</strong><span>员工规模</span></div></div>
+        <a class="link" href="#about">了解集团概况 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <div><span class="eye light">CONTACT · 联系我们</span><h2>把项目参数发给我们，<br>48 小时内给出选型建议</h2><small>技术热线　0471-398 6000</small></div>
+      <a class="btn light" href="#contact">提交技术需求</a>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div><a class="logo" href="#top" style="color:rgba(244,241,234,.95)"><i>鸿</i><span><b>鸿远集团</b><em>HONGYUAN GROUP</em></span></a><p style="margin-top:20px">新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p></div>
+    <div><h3>产品与方案</h3><ul><li><a href="#products">陆上风电整机</a></li><li><a href="#products">工商业储能</a></li><li><a href="#products">智能配电装备</a></li><li><a href="#products">数字运维平台</a></li></ul></div>
+    <div><h3>关于我们</h3><ul><li><a href="#about">集团简介</a></li><li><a href="#about">制造基地</a></li><li><a href="#about">资质与认证</a></li><li><a href="#about">加入我们</a></li></ul></div>
+    <div><h3>服务支持</h3><ul><li><a href="#news">资料下载</a></li><li><a href="#contact">常见问题</a></li><li><a href="#contact">售后服务</a></li><li><a href="#contact">联系我们</a></li></ul></div>
+    <div><h3>联系方式</h3><p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p><p style="margin-top:12px">电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p></div>
+  </div>
+  <div class="wrap"><div class="ft-b"><span>© 2026 鸿远能源装备集团有限公司</span><span>蒙ICP备00000000号（示例）</span><span>课程作业演示站点，企业信息均为虚构示例</span></div></div>
+</footer>
+
+<div class="vfilm" id="vfilm" aria-hidden="true">
+  <button type="button" id="vfilmClose" aria-label="关闭宣传片">×</button>
+  <video id="vfilmVideo" src="https://aka.doubaocdn.com/s/DXKFAsQQWE" poster="https://aka.doubaocdn.com/s/IHLxVYigAd" controls playsinline preload="metadata"></video>
+</div>
+
+<script>
+var hd=document.getElementById('hd');
+function sync(){hd.classList.toggle('solid',window.scrollY>20)}
+sync();window.addEventListener('scroll',sync,{passive:true});
+var vfilm=document.getElementById('vfilm');
+var vfilmVideo=document.getElementById('vfilmVideo');
+var vfilmClose=document.getElementById('vfilmClose');
+function closeFilm(){
+  vfilmVideo.pause();
+  vfilmVideo.currentTime=0;
+  vfilm.classList.remove('on');
+  vfilm.setAttribute('aria-hidden','true');
+}
+document.getElementById('playBtn').addEventListener('click',function(){
+  vfilm.classList.add('on');
+  vfilm.setAttribute('aria-hidden','false');
+  var p=vfilmVideo.play();
+  if(p&&typeof p.catch==='function')p.catch(function(){});
+});
+vfilmClose.addEventListener('click',closeFilm);
+vfilm.addEventListener('click',function(e){if(e.target===vfilm)closeFilm()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vfilm.classList.contains('on'))closeFilm()});
+document.getElementById('themeBtn').addEventListener('click',function(){alert('深色模式将在正式版实现（CSS 变量 + 本地记忆）')});
+</script>
+</body>
+</html>

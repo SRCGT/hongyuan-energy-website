@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品与方案 · 鸿远能源装备集团</title>
+<meta name="description" content="鸿远集团产品与方案：陆上风电整机、储能系统、智能配电装备与数字运维产品，支持按场景、分类筛选与热度排序。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">集团总部 · 内蒙古呼和浩特</span>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span class="topbar__item">国家高新技术企业 · 专精特新“小巨人”</span>
+      <span class="topbar__right">
+        <a href="about.html">集团概况</a>
+        <a href="contact.html">EN</a>
+        <a href="contact.html">服务热线 0471-398 6000</a>
+      </span>
+    </div>
+  </div>
+  <div class="nav" id="navBar">
+    <div class="container nav__inner">
+      <a class="brand" href="../index.html" aria-label="鸿远能源装备集团 首页">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 9.5 21.6 24.5h-11.2Z" fill="currentColor" opacity=".2"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg>
+        </span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="products.html">产品与方案</a>
+        <a href="cases.html">项目案例</a>
+        <a href="about.html">关于我们</a>
+        <a href="news.html">新闻动态</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+      <div class="nav__tools">
+        <a class="icon-btn" href="products.html" aria-label="搜索产品">
+          <svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg>
+        </a>
+        <button class="icon-btn" type="button" id="themeBtn" aria-label="切换深色模式" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="19" height="19"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke="currentColor" stroke-width="1.6"/></svg>
+        </button>
+        <a class="quote-btn" href="quote.html"><span>询价清单</span><b class="quote-btn__count" data-quote-count>0</b></a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="drawer__nav" aria-label="移动端导航">
+      <a href="../index.html">首页</a>
+      <a href="products.html">产品与方案</a>
+      <a href="cases.html">项目案例</a>
+      <a href="about.html">关于我们</a>
+      <a href="news.html">新闻动态</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+    <div class="drawer__foot"><p>服务热线</p><strong>0471-398 6000</strong></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__inner">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href="../index.html">首页</a><span>/</span><span aria-current="page">产品与方案</span>
+      </nav>
+      <h1>产品与方案</h1>
+      <p class="page-head__desc">四条产品线覆盖从发电到用电的完整链路。按分类与场景筛选，查看适配你项目工况的机型与配置。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:40px clamp(56px,7vw,96px)">
+    <div class="container">
+      <div class="toolbar">
+        <div class="filters" id="categoryFilters">
+          <span class="filters__label">分类</span>
+          <button class="chip is-active" type="button" data-cat="">全部</button>
+        </div>
+        <div class="filters" id="sceneFilters">
+          <span class="filters__label">场景</span>
+        </div>
+        <div class="toolbar__right">
+          <form class="search-box" id="searchForm" role="search">
+            <label for="kw" class="sr-only" style="position:absolute;left:-9999px">搜索产品</label>
+            <input type="search" id="kw" name="kw" placeholder="搜索机型、型号或标签" autocomplete="off">
+            <button type="submit" aria-label="搜索">
+              <svg viewBox="0 0 24 24" width="17" height="17"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg>
+            </button>
+          </form>
+          <select class="sort-select" id="sortSelect" aria-label="排序方式">
+            <option value="heat">按热度排序</option>
+            <option value="new">按上架时间</option>
+            <option value="sales">按交付量</option>
+            <option value="price-asc">价格从低到高</option>
+            <option value="price-desc">价格从高到低</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="list-meta" id="listMeta" role="status" aria-live="polite">正在加载产品数据…</p>
+      <div class="p-list" id="pList"></div>
+      <div class="load-more-wrap"><button class="load-more" type="button" id="loadMore" hidden>加载更多</button></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <span class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </span>
+      <p>新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p>
+    </div>
+    <div class="footer__col">
+      <h3>产品与方案</h3>
+      <ul>
+        <li><a href="products.html?cat=wind">陆上风电整机</a></li>
+        <li><a href="products.html?cat=storage">储能系统</a></li>
+        <li><a href="products.html?cat=grid">智能配电装备</a></li>
+        <li><a href="products.html?cat=digital">数字运维</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h3>关于我们</h3>
+      <ul>
+        <li><a href="about.html">集团简介</a></li>
+        <li><a href="about.html#base">制造基地</a></li>
+        <li><a href="about.html#cert">资质与认证</a></li>
+        <li><a href="contact.html">加入我们</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h3>服务支持</h3>
+      <ul>
+        <li><a href="news-detail.html?id=n-005">选型手册</a></li>
+        <li><a href="contact.html#faq">常见问题</a></li>
+        <li><a href="contact.html">售后服务</a></li>
+        <li><a href="contact.html">联系我们</a></li>
+      </ul>
+    </div>
+    <div class="footer__col footer__col--contact">
+      <h3>联系方式</h3>
+      <p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p>
+      <p>电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <em data-year>2026</em> 鸿远能源装备集团有限公司</span>
+    <span>蒙ICP备00000000号（示例）</span>
+    <a class="footer__admin" href="../admin.html">内容后台（演示）</a><span class="footer__note">本站为课程作业演示站点，企业信息与数据均为虚构示例</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/data.js"></script>
+<script>
+(function () {
+  'use strict';
+  var HY = window.HY, D = window.HYData;
+  var params = new URLSearchParams(location.search);
+  var state = {
+    category: HY.query('cat') || '',
+    scenes: (params.get('scene') || '').split(',').filter(Boolean),
+    keyword: HY.query('kw') || '',
+    sort: params.get('sort') || 'heat',
+    pageSize: 9,
+    visible: 9
+  };
+  var allProducts = [];
+  var categoriesData = { list: [], scenes: [] };
+
+  var listEl = document.getElementById('pList');
+  var metaEl = document.getElementById('listMeta');
+  var moreBtn = document.getElementById('loadMore');
+
+  Promise.all([D.getProducts(), D.getCategories()]).then(function (res) {
+    allProducts = res[0] || [];
+    categoriesData = res[1] || categoriesData;
+    D.bindScenes(categoriesData);
+    buildFilters();
+    if (state.keyword) document.getElementById('kw').value = state.keyword;
+    renderAll();
+    D.delegateAddToQuote(listEl, allProducts);
+  });
+
+  function buildFilters() {
+    var catBox = document.getElementById('categoryFilters');
+    var allChip = catBox.querySelector('[data-cat=""]');
+    if (allChip) allChip.classList.toggle('is-active', !state.category);
+    categoriesData.list.forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (c.id === state.category ? ' is-active' : '');
+      b.setAttribute('data-cat', c.id);
+      b.textContent = c.name;
+      catBox.appendChild(b);
+    });
+    catBox.addEventListener('click', function (e) {
+      var chip = e.target.closest('.chip');
+      if (!chip) return;
+      HY.$$('.chip', catBox).forEach(function (n) { n.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      state.category = chip.getAttribute('data-cat');
+      state.visible = state.pageSize;
+      renderAll();
+    });
+
+    var sceneBox = document.getElementById('sceneFilters');
+    (categoriesData.scenes || []).forEach(function (s) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (state.scenes.indexOf(s.id) > -1 ? ' is-active' : '');
+      b.setAttribute('data-scene', s.id);
+      b.textContent = s.name;
+      sceneBox.appendChild(b);
+    });
+    sceneBox.addEventListener('click', function (e) {
+      var chip = e.target.closest('.chip');
+      if (!chip) return;
+      var id = chip.getAttribute('data-scene');
+      var idx = state.scenes.indexOf(id);
+      if (idx > -1) { state.scenes.splice(idx, 1); chip.classList.remove('is-active'); }
+      else { state.scenes.push(id); chip.classList.add('is-active'); }
+      state.visible = state.pageSize;
+      renderAll();
+    });
+  }
+
+  document.getElementById('sortSelect').value = state.sort;
+
+  document.getElementById('sortSelect').addEventListener('change', function (e) {
+    state.sort = e.target.value;
+    renderAll();
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    state.keyword = document.getElementById('kw').value.trim();
+    state.visible = state.pageSize;
+    renderAll();
+  });
+
+  moreBtn.addEventListener('click', function () {
+    state.visible += state.pageSize;
+    renderAll();
+  });
+
+  listEl.addEventListener('click', function (e) {
+    if (!e.target.closest('#clearFilters')) return;
+    state.category = '';
+    state.scenes = [];
+    state.keyword = '';
+    state.sort = 'heat';
+    state.visible = state.pageSize;
+    document.getElementById('kw').value = '';
+    document.getElementById('sortSelect').value = 'heat';
+    HY.$$('#categoryFilters .chip').forEach(function (n, i) { n.classList.toggle('is-active', i === 0); });
+    HY.$$('#sceneFilters .chip').forEach(function (n) { n.classList.remove('is-active'); });
+    renderAll();
+  });
+
+  function syncUrl() {
+    var p = new URLSearchParams();
+    if (state.category) p.set('cat', state.category);
+    if (state.scenes.length) p.set('scene', state.scenes.join(','));
+    if (state.keyword) p.set('kw', state.keyword);
+    if (state.sort && state.sort !== 'heat') p.set('sort', state.sort);
+    var qs = p.toString();
+    try {
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+    } catch (err) {}
+  }
+
+  function renderAll() {
+    var list = D.filterProducts(allProducts, {
+      categoryId: state.category,
+      scenes: state.scenes,
+      keyword: state.keyword,
+      sort: state.sort
+    });
+
+    syncUrl();
+
+    if (!list.length) {
+      listEl.innerHTML = '<div class="p-empty"><strong>没有匹配的产品</strong>换一个分类或场景试试，也可以清空关键词重新搜索。' +
+        '<button class="btn--line" type="button" id="clearFilters" style="margin-top:16px">清空全部筛选</button></div>';
+      metaEl.textContent = '共 0 款产品';
+      moreBtn.hidden = true;
+      return;
+    }
+
+    var shown = list.slice(0, state.visible);
+    listEl.innerHTML = shown.map(function (p) { return D.productCard(p, { keyword: state.keyword }); }).join('');
+    metaEl.textContent = '共 ' + list.length + ' 款产品，当前显示 ' + shown.length + ' 款' +
+      (state.keyword ? '（关键词：' + state.keyword + '）' : '');
+    moreBtn.hidden = shown.length >= list.length;
+  }
+})();
+</script>
+</body>
+</html>
+
+
+

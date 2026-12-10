@@ -1,0 +1,17 @@
+{
+  "meta": { "updated": "2026-11-24", "version": "1.0" },
+  "list": [
+    { "id": "wind", "name": "陆上风电整机", "en": "WIND TURBINE", "desc": "4.X–6.X MW 平台，覆盖山地、沙戈荒与高海拔场址", "sort": 1 },
+    { "id": "storage", "name": "储能系统", "en": "ENERGY STORAGE", "desc": "工商业柜式与电网侧集装箱式，液冷方案", "sort": 2 },
+    { "id": "grid", "name": "智能配电装备", "en": "SMART GRID", "desc": "一二次融合开关柜、预制舱变电站与融合终端", "sort": 3 },
+    { "id": "digital", "name": "数字运维", "en": "DIGITAL O&M", "desc": "远程监测、预测性维护与电站监控系统", "sort": 4 }
+  ],
+  "scenes": [
+    { "id": "mountain", "name": "山地风电" },
+    { "id": "gobi", "name": "沙戈荒" },
+    { "id": "plateau", "name": "高海拔" },
+    { "id": "coastal", "name": "沿海" },
+    { "id": "industrial", "name": "工业园区" },
+    { "id": "urban", "name": "城市配网" }
+  ]
+}

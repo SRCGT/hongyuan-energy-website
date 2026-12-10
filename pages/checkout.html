@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>提交询价 · 鸿远能源装备集团</title>
+<meta name="description" content="填写项目与联系信息，提交询价清单，48 小时内获取选型建议与书面报价。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__item">集团总部 · 内蒙古呼和浩特</span>
+      <span class="topbar__sep" aria-hidden="true"></span>
+      <span class="topbar__item">国家高新技术企业 · 专精特新“小巨人”</span>
+      <span class="topbar__right"><a href="about.html">集团概况</a><a href="contact.html">EN</a><a href="contact.html">服务热线 0471-398 6000</a></span>
+    </div>
+  </div>
+  <div class="nav" id="navBar">
+    <div class="container nav__inner">
+      <a class="brand" href="../index.html" aria-label="鸿远能源装备集团 首页">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 9.5 21.6 24.5h-11.2Z" fill="currentColor" opacity=".2"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+        <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+      </nav>
+      <div class="nav__tools">
+        <a class="icon-btn" href="products.html" aria-label="搜索产品"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.4 16.4 21 21" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <button class="icon-btn" type="button" id="themeBtn" aria-label="切换深色模式" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <a class="quote-btn" href="quote.html"><span>询价清单</span><b class="quote-btn__count" data-quote-count>0</b></a>
+        <button class="burger" type="button" id="burgerBtn" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="drawer__nav" aria-label="移动端导航">
+      <a href="../index.html">首页</a><a href="products.html">产品与方案</a><a href="cases.html">项目案例</a>
+      <a href="about.html">关于我们</a><a href="news.html">新闻动态</a><a href="contact.html">联系我们</a>
+    </nav>
+    <div class="drawer__foot"><p>服务热线</p><strong>0471-398 6000</strong></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container page-head__inner">
+      <nav class="breadcrumb" aria-label="当前位置">
+        <a href="../index.html">首页</a><span>/</span><a href="quote.html">询价清单</a><span>/</span><span aria-current="page">提交询价</span>
+      </nav>
+      <h1>提交询价</h1>
+      <p class="page-head__desc">填写项目信息后提交，技术团队会在 48 小时内回复选型建议与书面报价。带 <b style="color:#c6a678">*</b> 的为必填项。</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-block:clamp(32px,4vw,52px) clamp(56px,7vw,96px)">
+    <div class="container">
+      <div id="checkoutWrap">
+        <div class="co-grid">
+          <form id="coForm" novalidate>
+            <div class="form-section" style="margin-top:0">
+              <h2>联系信息</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="company">公司名称<i>*</i></label>
+                  <input type="text" id="company" name="company" placeholder="例：内蒙古某某新能源有限公司" autocomplete="organization">
+                  <span class="field__err" data-err="company"></span>
+                </div>
+                <div class="field">
+                  <label for="contactName">联系人<i>*</i></label>
+                  <input type="text" id="contactName" name="contactName" placeholder="您的姓名" autocomplete="name">
+                  <span class="field__err" data-err="contactName"></span>
+                </div>
+                <div class="field">
+                  <label for="phone">联系电话<i>*</i></label>
+                  <input type="tel" id="phone" name="phone" placeholder="手机号或 0471-3986000" autocomplete="tel">
+                  <span class="field__err" data-err="phone"></span>
+                </div>
+                <div class="field">
+                  <label for="email">电子邮箱<i>*</i></label>
+                  <input type="email" id="email" name="email" placeholder="用于接收书面报价" autocomplete="email">
+                  <span class="field__err" data-err="email"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h2>项目信息</h2>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="location">项目所在地<i>*</i></label>
+                  <input type="text" id="location" name="location" placeholder="例：内蒙古乌兰察布市">
+                  <span class="field__err" data-err="location"></span>
+                </div>
+                <div class="field">
+                  <label for="deadline">期望交付时间</label>
+                  <select id="deadline" name="deadline">
+                    <option value="3">3 个月内</option>
+                    <option value="6">3–6 个月</option>
+                    <option value="12">6–12 个月</option>
+                    <option value="0">暂未确定</option>
+                  </select>
+                  <span class="field__err"></span>
+                </div>
+                <div class="field field--full">
+                  <label>报价方式</label>
+                  <div class="radio-line">
+                    <label><input type="radio" name="quoteType" value="书面报价" checked>书面报价</label>
+                    <label><input type="radio" name="quoteType" value="电话沟通">电话沟通</label>
+                    <label><input type="radio" name="quoteType" value="现场交流">现场交流</label>
+                  </div>
+                  <span class="field__err"></span>
+                </div>
+                <div class="field field--full">
+                  <label for="remark">需求说明</label>
+                  <textarea id="remark" name="remark" placeholder="可说明场址条件、并网电压等级、是否需要安装调试服务、期望的交货批次等。"></textarea>
+                  <span class="field__hint">信息越具体，选型建议越准确；此处内容仅保存在本机浏览器。</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="detail__actions">
+              <button class="btn--solid" type="submit" id="submitBtn">提交询价</button>
+              <a class="btn--line" href="quote.html">返回清单</a>
+            </div>
+            <p class="notice" style="margin-top:22px">本站为纯静态演示站点：提交后询价单保存在浏览器 localStorage 中，不涉及真实账号与支付，也不会向外部发送数据。</p>
+          </form>
+
+          <aside class="co-aside" aria-labelledby="asideTitle">
+            <h2 id="asideTitle">清单摘要</h2>
+            <div id="asideItems"></div>
+            <div class="co-total">参考合计<b id="asideTotal">¥ 0</b></div>
+            <p class="field__hint" style="margin-top:12px">提交后清单会被清空，询价单可在用户中心查看。</p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <span class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3.5 27 21H5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 27.5h27" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <span class="brand__text"><strong>鸿远集团</strong><em>HONGYUAN GROUP</em></span>
+      </span>
+      <p>新能源装备制造与系统解决方案<br>让每一度绿电都落在可靠的设备上</p>
+    </div>
+    <div class="footer__col"><h3>产品与方案</h3><ul><li><a href="products.html?cat=wind">陆上风电整机</a></li><li><a href="products.html?cat=storage">储能系统</a></li><li><a href="products.html?cat=grid">智能配电装备</a></li><li><a href="products.html?cat=digital">数字运维</a></li></ul></div>
+    <div class="footer__col"><h3>关于我们</h3><ul><li><a href="about.html">集团简介</a></li><li><a href="about.html#base">制造基地</a></li><li><a href="about.html#cert">资质与认证</a></li><li><a href="contact.html">加入我们</a></li></ul></div>
+    <div class="footer__col"><h3>服务支持</h3><ul><li><a href="news-detail.html?id=n-005">选型手册</a></li><li><a href="contact.html#faq">常见问题</a></li><li><a href="contact.html">售后服务</a></li><li><a href="contact.html">联系我们</a></li></ul></div>
+    <div class="footer__col footer__col--contact"><h3>联系方式</h3><p>内蒙古自治区呼和浩特市赛罕区<br>鸿远科技园 1 号楼</p><p>电话　0471-398 6000<br>邮箱　contact@hongyuan-group.example</p></div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <em data-year>2026</em> 鸿远能源装备集团有限公司</span>
+    <span>蒙ICP备00000000号（示例）</span>
+    <a class="footer__admin" href="../admin.html">内容后台（演示）</a><span class="footer__note">本站为课程作业演示站点，企业信息与数据均为虚构示例</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var HY = window.HY;
+  var form = document.getElementById('coForm');
+  var wrap = document.getElementById('checkoutWrap');
+  var asideItems = document.getElementById('asideItems');
+  var asideTotal = document.getElementById('asideTotal');
+
+  var RULES = {
+    company: { label: '公司名称', test: function (v) { return v.length >= 2; }, msg: '请填写完整的公司名称' },
+    contactName: { label: '联系人', test: function (v) { return v.length >= 2 && v.length <= 20; }, msg: '请填写 2–20 个字的联系人姓名' },
+    phone: {
+      label: '联系电话',
+      test: function (v) { return /^1[3-9]\d{9}$/.test(v) || /^0\d{2,3}-\d{7,8}$/.test(v); },
+      msg: '请填写 11 位手机号，或 0471-3986000 这样的固话'
+    },
+    email: { label: '电子邮箱', test: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }, msg: '邮箱格式不正确，例：name@company.com' },
+    location: { label: '项目所在地', test: function (v) { return v.length >= 2; }, msg: '请填写项目所在城市或场址' }
+  };
+
+  renderAside();
+  prefill();
+
+  function renderAside() {
+    var list = HY.getQuote();
+    if (!list.length) {
+      asideItems.innerHTML = '<p class="field__hint">清单为空，请先到产品页选择设备。</p>';
+      asideTotal.textContent = '¥ 0';
+      return;
+    }
+    asideItems.innerHTML = list.map(function (item) {
+      return '<div class="co-item"><span>' + HY.escapeHtml(item.name) + '<br><small>' + HY.escapeHtml(item.config || '标准型') +
+        ' × ' + item.qty + '</small></span><b>' + HY.priceText(HY.quoteSubtotal(item)) + '</b></div>';
+    }).join('');
+    asideTotal.textContent = HY.priceText(HY.quoteTotal());
+  }
+
+  function prefill() {
+    var user = HY.currentUser();
+    if (user) {
+      if (user.company) document.getElementById('company').value = user.company;
+      if (user.name) document.getElementById('contactName').value = user.name;
+      if (user.phone) document.getElementById('phone').value = user.phone;
+      if (user.email) document.getElementById('email').value = user.email;
+    }
+  }
+
+  function showError(name, message) {
+    var input = document.getElementById(name);
+    var box = form.querySelector('[data-err="' + name + '"]');
+    if (input) input.classList.toggle('is-error', !!message);
+    if (box) box.textContent = message || '';
+  }
+
+  function validate() {
+    var valid = true;
+    Object.keys(RULES).forEach(function (name) {
+      var input = document.getElementById(name);
+      var value = (input.value || '').trim();
+      var rule = RULES[name];
+      var msg = '';
+      if (!value) msg = '请填写' + rule.label;
+      else if (!rule.test(value)) msg = rule.msg;
+      showError(name, msg);
+      if (msg) valid = false;
+    });
+    return valid;
+  }
+
+  form.addEventListener('blur', function (e) {
+    var name = e.target.id;
+    if (!RULES[name]) return;
+    var value = (e.target.value || '').trim();
+    var rule = RULES[name];
+    if (!value) { showError(name, '请填写' + rule.label); return; }
+    showError(name, rule.test(value) ? '' : rule.msg);
+  }, true);
+
+  form.addEventListener('input', function (e) {
+    if (RULES[e.target.id]) showError(e.target.id, '');
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!HY.getQuote().length) {
+      HY.toast('清单为空，先选择设备再提交');
+      return;
+    }
+    if (!validate()) {
+      HY.toast('请检查标红的必填项');
+      var firstErr = form.querySelector('.is-error');
+      if (firstErr) firstErr.focus();
+      return;
+    }
+
+    var items = HY.getQuote();
+    var order = {
+      no: 'HY' + new Date().getFullYear() + String(new Date().getMonth() + 1).padStart(2, '0') + String(Date.now()).slice(-6),
+      createdAt: new Date().toISOString(),
+      status: '待报价',
+      total: HY.quoteTotal(),
+      items: items,
+      contact: {
+        company: document.getElementById('company').value.trim(),
+        name: document.getElementById('contactName').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        location: document.getElementById('location').value.trim(),
+        deadline: document.getElementById('deadline').value,
+        quoteType: (form.querySelector('input[name="quoteType"]:checked') || {}).value || '书面报价',
+        remark: document.getElementById('remark').value.trim()
+      }
+    };
+
+    var orders = HY.read(HY.keys.orders, []);
+    if (!Array.isArray(orders)) orders = [];
+    orders.unshift(order);
+    HY.write(HY.keys.orders, orders);
+    HY.write(HY.keys.addr, { location: order.contact.location, company: order.contact.company });
+    HY.clearQuote();
+    renderSuccess(order);
+    HY.toast('询价单已提交');
+  });
+
+  function renderSuccess(order) {
+    var rows = order.items.map(function (item) {
+      return '<div class="co-item"><span>' + HY.escapeHtml(item.name) + ' × ' + item.qty + '</span><b>' + HY.priceText(HY.quoteSubtotal(item)) + '</b></div>';
+    }).join('');
+    var user = HY.currentUser();
+    var guestNote = user ? '' : '<p class="field__hint" style="margin-top:14px">当前未登录。登录或注册后，可在用户中心查看这张询价单。</p>';
+    var userLink = user
+      ? '<a class="btn--line" href="user.html">查看我的询价</a>'
+      : '<a class="btn--line" href="login.html">登录后查看</a>';
+
+    wrap.innerHTML =
+      '<div class="success-card">' +
+        '<b>询价单已提交</b>' +
+        '<p>我们已收到你的需求，技术团队会在 48 小时内通过 ' + HY.escapeHtml(order.contact.email) + ' 与你联系。</p>' +
+        '<div class="success-card__no">询价单号　' + order.no + '</div>' +
+        '<div style="text-align:left">' + rows + '<div class="co-total">参考合计<b>' + HY.priceText(order.total) + '</b></div></div>' +
+        guestNote +
+        '<div class="success-card__actions">' +
+          '<a class="btn--solid" href="../index.html">返回首页</a>' + userLink +
+        '</div>' +
+      '</div>';
+    document.getElementById('asideTitle') && document.getElementById('asideTitle').remove();
+  }
+})();
+</script>
+</body>
+</html>
+
+
+
