@@ -181,9 +181,13 @@ qy/
 
 ## 八、部署（课程要求“上线并提供地址”）
 
-**当前在线地址（cpolar 内网穿透，临时）**：<https://f0c7726.r31.cpolar.top>
+**正式在线地址（GitHub Pages，固定）**：<https://srcgt.github.io/hongyuan-energy-website/>
 
-该地址由本机 `serve.js`（8936 端口）+ cpolar 隧道提供，只要本机不休眠、两个进程保持运行即可公网访问。隧道重启后子域名会变化，需以启动窗口输出的新地址为准（同时保存在用户目录的 `cpolar-url.txt`）。重新开隧道直接双击项目根目录的 `启动官网.bat`，选 `2` 即可自动启动本地服务并建立隧道。
+**源码仓库**：<https://github.com/SRCGT/hongyuan-energy-website>
+
+站点由 GitHub Pages 发布，构建分支 `main`、发布目录为根目录；向 `main` 分支推送后会自动重新构建，地址保持不变。
+
+**本机临时演示（cpolar，备选）**：双击 `启动官网.bat` 选 `2`，由本机 `serve.js`（8936 端口）+ cpolar 隧道提供临时公网地址。该地址随隧道重启变化，仅用于课堂现场演示，不作为正式在线地址。
 
 cpolar 客户端是单文件工具，存放在 `C:\Users\86151\cpolar.exe`，不属于站点源码，打包提交时可忽略。
 
