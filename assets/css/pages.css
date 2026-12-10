@@ -457,6 +457,23 @@ mark { padding: 0 2px; color: inherit; background: rgba(198, 166, 120, .32); }
   background: linear-gradient(0deg, rgba(8, 17, 25, .88), transparent);
 }
 
+/* ---------- 产品讲解音频 ---------- */
+.media-audio {
+  margin-top: 20px;
+  padding: 20px 24px 18px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg-alt);
+}
+.media-audio .eyebrow { margin: 0 0 10px; }
+.media-audio audio { display: block; width: 100%; }
+.media-audio__note {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
 /* ---------- 询价清单 / 结算 ---------- */
 .q-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .q-table thead th {
