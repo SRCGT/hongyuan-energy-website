@@ -371,20 +371,30 @@ mark { padding: 0 2px; color: inherit; background: rgba(198, 166, 120, .32); }
   gap: 12px;
   margin-top: 26px;
 }
-.btn--solid {
+.btn--solid,
+.btn--line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: 50px;
+  font-size: 14.5px;
+  letter-spacing: .1em;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-align: center;
+  border: 1px solid transparent;
+  transition: .3s var(--ease);
+}
+.btn--solid {
   padding: 0 34px;
   color: #f4f1ea;
   background: var(--ink);
-  transition: .3s var(--ease);
 }
 .btn--solid:hover { background: var(--ink-2); transform: translateY(-2px); }
 .btn--line {
-  min-height: 50px;
   padding: 0 30px;
   color: var(--text);
-  border: 1px solid var(--line);
-  transition: .3s var(--ease);
+  border-color: var(--line);
 }
 .btn--line:hover { border-color: var(--gold); color: var(--gold); }
 .btn--fav.is-on { color: var(--gold); border-color: var(--gold); }
@@ -1123,7 +1133,7 @@ mark { padding: 0 2px; color: inherit; background: rgba(198, 166, 120, .32); }
   .q-table td { border: 0; padding: 6px 0; }
   .q-foot { flex-direction: column; align-items: stretch; }
   .q-total { display: flex; justify-content: space-between; align-items: baseline; }
-  .q-actions .btn, .q-actions .btn--solid { flex: 1 1 100%; }
+  .q-actions .btn, .q-actions .btn--line, .q-actions .btn--solid { flex: 1 1 100%; }
   .form-grid { grid-template-columns: 1fr; }
   .detail__price b { font-size: 22px; }
   .admin-table { font-size: 12.5px; }

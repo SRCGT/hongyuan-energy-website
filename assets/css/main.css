@@ -274,15 +274,22 @@ svg { display: block; }
 }
 .quote-btn:hover { background: rgba(255, 255, 255, .12); border-color: rgba(255, 255, 255, .7); }
 .quote-btn__count {
-  display: grid;
-  place-items: center;
-  min-width: 20px; height: 20px;
-  padding-inline: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
   font-size: 11px;
   font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
   background: var(--gold-soft);
   color: #12202c;
-  border-radius: 20px;
+  border-radius: 999px;
 }
 
 .burger {
